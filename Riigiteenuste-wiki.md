@@ -4,6 +4,6 @@ Siin on ja täiendatakse infot riigiteenuste kaardistamise, mõõtmise jms. koht
 
 Teemad, mille kohta infot leiad:
 
-- teenuse mõiste
+- [teenuse mõiste](https://github.com/MKM-ITAO/riigiteenused/wiki/Teenuse-m%C3%B5iste)
 
-- statistika metoodika 
+- [statistika metoodika](https://github.com/MKM-ITAO/riigiteenused/wiki/Statistika-metoodika) 
