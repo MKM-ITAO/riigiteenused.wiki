@@ -6,5 +6,5 @@ Teemad, mille kohta infot leiad:
 
 - [teenuse mõiste](https://github.com/MKM-ITAO/riigiteenused/wiki/Teenuse-m%C3%B5iste)
 
-- [statistika metoodikad](https://github.com/MKM-ITAO/riigiteenused/wiki/Statistika-metoodikad) 
+- [mõõdikud](https://github.com/MKM-ITAO/riigiteenused/wiki/M%C3%B5%C3%B5dikud) 
 
