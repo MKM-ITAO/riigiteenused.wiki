@@ -8,3 +8,4 @@ Teemad, mille kohta infot leiad:
 
 - [mõõdikud](https://github.com/MKM-ITAO/riigiteenused/wiki/M%C3%B5%C3%B5dikud) 
 
+- [Juhend andmete allalaadimiseks excelina](https://github.com/MKM-ITAO/riigiteenused/wiki/Andmete-allalaadimine)
