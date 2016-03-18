@@ -8,6 +8,9 @@ Teemad, mille kohta infot leiad:
 
 - [mõõdikud](https://github.com/MKM-ITAO/riigiteenused/wiki/M%C3%B5%C3%B5dikud):
 
-        - osutamiste arv
+        - [osutamiste arv](https://github.com/MKM-ITAO/riigiteenused/wiki/Osutamiste-arv)
+        - [rahulolu](https://github.com/MKM-ITAO/riigiteenused/wiki/Rahulolu)
+        - [teenuse maksumus](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
+        - [kliendi ajakulu](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
 
 - [Juhend andmete allalaadimiseks excelina](https://github.com/MKM-ITAO/riigiteenused/wiki/Andmete-allalaadimine)
