@@ -7,7 +7,6 @@ Teemad, mille kohta infot leiad:
 - [teenuse mõiste](https://github.com/MKM-ITAO/riigiteenused/wiki/Teenuse-m%C3%B5iste)
 
 - [mõõdikud](https://github.com/MKM-ITAO/riigiteenused/wiki/M%C3%B5%C3%B5dikud):
-
        - [osutamiste arv](https://github.com/MKM-ITAO/riigiteenused/wiki/Osutamiste-arv)
        - [rahulolu](https://github.com/MKM-ITAO/riigiteenused/wiki/Rahulolu)
        - [maksumus](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
