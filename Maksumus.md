@@ -1,0 +1,1 @@
+siia tuleb info teenuse maksumuse kohta
