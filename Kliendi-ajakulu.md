@@ -1,0 +1,1 @@
+siia tuleb info kliendi ajakulu kohta
