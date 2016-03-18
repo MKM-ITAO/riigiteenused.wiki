@@ -1,4 +1,4 @@
-Teenuste rahulolu mõõtmiseks kasutame soovitusindeksi meetodit (_[Net Promoter Score](https://www.netpromoter.com/know/ "https://www.netpromoter.com/know/")_). Mille sisu on suhteliselt lihtne:
+Teenuste rahulolu mõõtmiseks kasutame __soovitusindeksi__ meetodit (_[Net Promoter Score](https://www.netpromoter.com/know/ "https://www.netpromoter.com/know/")_). Mille sisu on suhteliselt lihtne:
 - kliendile __saadetakse e-mail__, milles palutakse tal hinnata skaalal 0-10, kui rahule ta teenusega jäi (originaalis kui tõenäoliselt ta teenust soovitab sõbrale/kolleegile). E-kiri tuleks saata kasutajatele, kes teenust tarbisid hiljuti (maksimaalselt  kuu aega tagasi, ideaalis paari päeva jooksul), et nad mäletaks teenuse osutamist. Oluline on lisada vabatekstiväli, kus kasutaja peab põhjendama, miks ta sellise hinde andis
 - kui tulemused on käes, eemaldatakse tulemustest hinded 7-8 (neid loetakse __neutraalseteks__). Seejärel arvutatakse mitu % on __soovitajaid__ (hinded 9-10) kogu vastanutest (kaasa arvatud neutraalsed) ning mitu % on __mittesoovitajaid__ (hinded 0-6). 
 - seejärel lahutatakse soovitajate %-st mittesoovitajate %-t ning tulemus ongi soovitusindeks
