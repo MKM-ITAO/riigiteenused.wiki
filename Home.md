@@ -13,3 +13,4 @@ Teemad, mille kohta infot leiad:
        - [kliendi ajakulu](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
 
 - [Juhend andmete allalaadimiseks excelina](https://github.com/MKM-ITAO/riigiteenused/wiki/Andmete-allalaadimine)
+- [Juhend teenuste sisestamiseks ja haldamiseks](https://github.com/MKM-ITAO/riigiteenused/wiki/Teenuste-sisestamine-ja-haldamine)
