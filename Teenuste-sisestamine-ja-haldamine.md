@@ -4,6 +4,8 @@ Rakendusse sisselogimiseks peab sul olema kasutajatunnus ja parool. Kui sul need
 
 Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on kuvatud sisselogimise vorm. Pärast rakendusse sisse logimist on lehe päises kuvatud Drupali põhimenüü:
 
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/pilt1.png?raw=true)
+
 ##Teenuse loomine (teenuse sisutüüp)
 
 Uue teenuse loomiseks valida __„Lisa uus teenus“__, mis asub lehekülje päises.  
@@ -51,7 +53,8 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
 - Lisainfo ja märkused – lisainfo ja märkused makse, eel-, järeltingimuse, regulatsiooni, seisundi  kohta.
 
 Kirjeldatud teenuste avaldamine:
- 
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/pilt2.png?raw=true) 
 
 Muu funktsionaalsus:
 - Kui mõni kohustuslikest väljadest on täitmata, siis kuvatakse kasutajale veateade (enne ei saa teenuse kirjeldust salvestada, kui kohutuslikud väljad on täidetud).
@@ -79,6 +82,8 @@ Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele ka
 ##Teenuste haldamine
 
 Teenuseid on kõige mugavam hallata (otsida, muuta jne) Drupali “Sisu” leheküljel. Leiad selle Drupali põhimenüüst. 
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/pilt%203.png?raw=true)
 
 Antud leheküljel saad:
 - Alustada teenuse lisamist.
