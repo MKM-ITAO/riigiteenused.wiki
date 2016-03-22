@@ -1,0 +1,106 @@
+#Sisselogimine
+
+Rakendusse sisselogimiseks peab sul olema kasutajatunnus ja parool. Kui sul need puuduvad, siis pöördu rakenduse administraatori poole (riigiteenused@mkm.ee e-posti aadressi vahendusel saates vastava taotluse märkides enda ees- ja perekonnanimi ning asutuse nime, mida esindatakse).
+
+Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on kuvatud sisse logimise vorm. Pärast rakendusse sisse logimist on lehe päises kuvatud Drupali põhimenüü:
+
+#Teenuse loomine (teenuse sisutüüp)
+
+Uue teenuse loomiseks valida __„Lisa uus teenus“__, mis asub lehekülje päises.  
+
+Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väljad koos seletustega:
+- __Allasutus__ - väärtuse valimine on kohustuslik juhul kui pole vaikimisi juba määratud Teenus kuvatakse välja valitud allasutuse all.
+- Osakond / Üksus – teenuse osutaja osakond
+- Lisainfo ja märkused teenuse osutaja kohta  – täiendav info teenuse osutaja kohta
+- Sündmus –  elu –või ärisüdmus, millega teenus on seotud (nt. lapse sünd, ettevõtte asutamine). Lisada juhul, kui asutus on määratlenud elu- või ärisündmused inimeste elus. 
+- __Teenuse prefix__ - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
+- __Tunnus__  - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
+- __Avaliku teenuse nimi__ - kohustuslik väli. Maksimum tähemärkide arv on 80 tähemärki. Teenuse nimi kuvatakse kasutajale välja statistika ja otsingu vaadetes. Teenuse nime sõnastamisel panna rõhku kliendivaatele: „mida klient peab/saab teha?“. Vältida ametniku vaadet teenustele: andmine, väljastamine, menetlemine, rakendamine, korraldamine läbivaatamine vms. 
+- __Kirjeldus__ – kohustuslik väli, mis kuvatakse kasutajale teenuste otsingu tulemuste vaates teenuse lühikirjeldusena (maksimum tähemärkide arv on 245 tähemärki).  Teenuse kirjeldus peaks andma edasi selle informatsiooni, mis pealkirja ei mahtunud, aga mis on vajalik kliendile koheseks otsustamiseks, kas see teenus on tema jaoks või mitte. 
+- __Sihtgrupp__ - kohustuslik väli, mis kuvatakse kasutajale  teenuste otsingu tulemuste vaates. Sihtgrupp näitab, kellele teenus on suunatud. 
+- __Tegevusvaldkond__ – kohustuslik väli, näitab asutuse/ministeeriumi tegevusvaldkonda, millega teenus on seotud. Tegevusvaldkondi on peaadministraatoril (MKMil) võimalik vajadusel juurde lisada/muuta.
+- __Teenuse tüüp__ - kohustuslik väli, mis kuvatakse kasutajale  teenuste otsingu tulemuste vaates. Võimalik vajadusel peaadministraatoril (MKMil) juurde lisada/muuta. Ühiste tunnuste või omaduste järgi eristatav rühm. Tegevusel või tulemil põhinev rühm. 
+- Lisainfo ja märkused teenuse üldandmete kohta – täiendav info teenuse üldandmete kohta
+- Nimi – teenuse omaniku nimi
+- Ametinimetus – teenuse omaniku ametinimetus
+- Telefon – teenuse omaniku telefon
+- E-mail – teenuse omaniku e-mail
+- Lisainfo ja märkused teenuse vastutaja / omaniku kohta – täiendav info teenuse omaniku kohta
+- Mõõtmismetoodika kirjeldus – kirjeldus teenuste mõõtmisel kasutatud meetoditest
+- __Mõõtmise aasta ja kanalid:__
+    + Ühele teenusele saab lisada statistikat erinevate aastate lõikes. Uue aasta lisamiseks vajuta nuppu “lisa uus”. Samuti on võimalik lisatud aastat eemaldada.
+    + Ühele teenusele saab lisada rohkem, kui ühe kanali. Uue kanali lisamiseks vajuta plokis „Mõõtmise aasta ja kanalid“ nuppu “lisa uus“. Samuti on võimalik lisatud kanalit eemaldada.
+    + __Kanal__ – kohustuslik väli. Kanal, mille kaudu teenust osutatakse. Kui teenuse kanali kohta kogutakse alljärgnevat statistikat, siis sisestada näitaja kohta arvväärtus (mittenumbrilisi väärtusi sisestades ilmub salvestamisel veateade). Statistikat kogutakse konkreetse mõõtmise aasta kohta tervikuna. Näitajad, mille kohta statistikat sisestada:
+        * [Osutamiste arv (kordades)](https://github.com/MKM-ITAO/riigiteenused/wiki/Osutamiste-arv)
+        * [Aasta rahulolu (%)](https://github.com/MKM-ITAO/riigiteenused/wiki/Rahulolu)
+        * [Aasta halduskulu (€, asutuse palga- ja halduskulud, mis on seotud teenuse osutamisega. Täpne metoodika on väljatöötamisel)](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
+        * [Ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
+    + __Viide teenusele__ – kohustuslik väli, kui väli „Kanal“ on valitud.  Antud välja tuleb sisestada teenuse veebi aadress/URL (keskkond, kus kasutaja saab teenust kasutada või siis teenuse kohta lisainformatsiooni lugeda). 
+- __Makse__ – kohustuslik väli. Näitab ära, kas teenus on tasuta, tuleb tasuda teenustasu või riigilõivu. 
+- Eeltingimused –milline teenus(ed) peab/vad olema tarbitud enne, kui antud teenust saab tarbida (nt peab olema juriidiline isik, peab olema mingi luba, läbitud koolitus/arstlik kontroll jne)
+- Järeltingimused – millised järeltingimusi teenuse tarbimine loob. Ehk millistele teenustele on selle teenuse tarbimine eeltingimuseks.  
+- Seotud dokumendid – dokumendid, mis peavad kliendil olemas olema, et teenust tarbida (nt pass/ID kaart, mingisugune luba).
+- __Regulatsioon__ – kohustuslik väli. Antud välja tuleb sisestada URL seadustele / määrustele/juhenditele, mis reguleerivad  teenuse pakkumist.
+- __Teenuse seisund__ – kohustuslik väli. Kokku on neli erinevat seisundit:
+          - Loomisel - teenus/teenuse kirjeldus on loomisel (pole veel täielikult valmis) ning seda ei avalikustata kasutajale. 
+          - Aktiivne - teenus on valmis ja kasutajale avalik. 
+          - Arhiveeritud - teenus ei ole enam kasutusel ning selle kirjeldust kasutajale ei avalikustata. 
+          - Muudatust vajav (Asenda, Lihtsusta, Korrasta, Uuenda) - teenus on aktiivne, kuid on teada, et teenus vajab ümbertegemist (hetkel ei pruugi teada olla, millal ümber tehakse). Teenuse kirjeldus on kliendile kuvatud, tema ei näe märget muudatust vajav.
+- Teenuse aegumise kuupäev - antud kuupäeva saabumisel teenus pole enam avalik kasutajale. Teenus saab pärast kuupäeva seisundi “arhiveeritud”.
+- Funktsioon – millist asutusele seadusega pandud eesmärki aitab teenus saavutada. 
+- Lisainfo ja märkused – lisainfo ja märkused makse, eel-, järeltingimuse, regulatsiooni, seisundi  kohta.
+
+Kirjeldatud teenuste avaldamine:
+ 
+
+Muu funktsionaalsus:
+- Kui mõni kohustuslikest väljadest on täitmata, siis kuvatakse kasutajale veateade (enne ei saa teenuse kirjeldust salvestada, kui kohutuslikud väljad on täidetud).
+
+
+#Teenuse kanal ja prioriteedid
+
+Teenuste kanalite tüübid ja prioriteedid on järgmised:
+1. E-iseteenindus
+2. Eesti.ee
+3. Veebileht
+4. Nutirakendus
+5. Digitelevisioon
+6. E-post
+7. Tekstisõnum
+8. Telefon
+9. Faks
+10. Post
+11. Letiteenus büroos
+12. Kliendi juures
+
+Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele kasutaja suunatakse ja millist teenuse kanali tüüpi kuvatakse välja otsingutulemustes. Näiteks - kui teenusel on nii e-iseteenindus kui ka eesti.ee lehekülg, siis suunatakse kasutaja e-iseteenindusse, sest antud kanal on kõrgema prioriteediga.
+
+# Teenuste haldamine
+
+Teenuseid on kõige mugavam hallata (otsida, muuta jne) Drupali “Sisu” leheküljel. Leiad selle Drupali põhimenüüst. 
+
+Antud leheküljel saad:
+- Alustada teenuse lisamist.
+- Alustada teenuse muutmist.
+- Kustutada sisu (sh. mitu erinevat teenust korraga).
+- Otsida teenuseid.
+Kuvatud on info teenuse staatuse, avaldaja ja avaldamise kuupäeva kohta.
+
+__Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki „haldusala teenused“ alt__ (kirjeldused on esialgsed ning võivad muutuda): https://www.mkm.ee/et/teenuste-otsing "https://www.mkm.ee/et/teenuste-otsing"
+
+#Oma parooli muutmine
+
+Kui kasutaja logib sisse, siis peab ta tegema parooli muutmiseks järgmised sammud:
+1. päises on kuvatud tema kasutajanimi > vajutama sellele
+2. kasutaja suunatakse oma profiili lehele > alla lehe jaluses on kuvatud väike menüü > vajutama "muuda"
+3. kasutaja suunatakse lehele, kus peab parooli muutma. parooli muutmiseks peab ta sisestama ka oma vana parooli.
+4. Kasutajaparool peab olema vähemalt 12-tähemärgiline ning sisaldama nii suuri kui ka väikeseid tähti, tähemärke ning numbreid
+
+#Kasutajatugi
+
+* Teenuste kaardistamise ja kirjeldamisega seotud materjalid leiad siit: https://github.com/MKM-ITAO/riigiteenused
+* Probleemid ja ettepanekud saab lisada siia: https://github.com/MKM-ITAO/riigiteenused/issues või kirjutades aadressil riigiteenused@mkm.ee
+* Korduma kippuvad küsimused leiad siit: https://mkm.ee/et/itao-kkk
+* Kataloogi masinloetav vaade (JSON formaadis): https://www.riigiteenused.ee/api/et/all
+
+
