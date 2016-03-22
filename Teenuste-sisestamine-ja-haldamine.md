@@ -60,6 +60,7 @@ Muu funktsionaalsus:
 ##Teenuse kanal ja prioriteedid
 
 Teenuste kanalite tüübid ja prioriteedid on järgmised:
+
 1. E-iseteenindus
 2. Eesti.ee
 3. Veebileht
