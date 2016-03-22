@@ -2,7 +2,7 @@
 
 Rakendusse sisselogimiseks peab sul olema kasutajatunnus ja parool. Kui sul need puuduvad, siis pöördu rakenduse administraatori poole (riigiteenused@mkm.ee e-posti aadressi vahendusel saates vastava taotluse märkides enda ees- ja perekonnanimi ning asutuse nime, mida esindatakse).
 
-Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on kuvatud sisse logimise vorm. Pärast rakendusse sisse logimist on lehe päises kuvatud Drupali põhimenüü:
+Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on kuvatud sisselogimise vorm. Pärast rakendusse sisse logimist on lehe päises kuvatud Drupali põhimenüü:
 
 ##Teenuse loomine (teenuse sisutüüp)
 
@@ -92,6 +92,7 @@ __Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki �
 ##Oma parooli muutmine
 
 Kui kasutaja logib sisse, siis peab ta tegema parooli muutmiseks järgmised sammud:
+
 1. päises on kuvatud tema kasutajanimi > vajutama sellele
 2. kasutaja suunatakse oma profiili lehele > alla lehe jaluses on kuvatud väike menüü > vajutama "muuda"
 3. kasutaja suunatakse lehele, kus peab parooli muutma. parooli muutmiseks peab ta sisestama ka oma vana parooli.
