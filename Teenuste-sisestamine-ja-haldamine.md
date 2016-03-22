@@ -1,10 +1,10 @@
-#Sisselogimine
+##Sisselogimine
 
 Rakendusse sisselogimiseks peab sul olema kasutajatunnus ja parool. Kui sul need puuduvad, siis pöördu rakenduse administraatori poole (riigiteenused@mkm.ee e-posti aadressi vahendusel saates vastava taotluse märkides enda ees- ja perekonnanimi ning asutuse nime, mida esindatakse).
 
 Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on kuvatud sisse logimise vorm. Pärast rakendusse sisse logimist on lehe päises kuvatud Drupali põhimenüü:
 
-#Teenuse loomine (teenuse sisutüüp)
+##Teenuse loomine (teenuse sisutüüp)
 
 Uue teenuse loomiseks valida __„Lisa uus teenus“__, mis asub lehekülje päises.  
 
@@ -57,7 +57,7 @@ Muu funktsionaalsus:
 - Kui mõni kohustuslikest väljadest on täitmata, siis kuvatakse kasutajale veateade (enne ei saa teenuse kirjeldust salvestada, kui kohutuslikud väljad on täidetud).
 
 
-#Teenuse kanal ja prioriteedid
+##Teenuse kanal ja prioriteedid
 
 Teenuste kanalite tüübid ja prioriteedid on järgmised:
 1. E-iseteenindus
@@ -75,7 +75,7 @@ Teenuste kanalite tüübid ja prioriteedid on järgmised:
 
 Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele kasutaja suunatakse ja millist teenuse kanali tüüpi kuvatakse välja otsingutulemustes. Näiteks - kui teenusel on nii e-iseteenindus kui ka eesti.ee lehekülg, siis suunatakse kasutaja e-iseteenindusse, sest antud kanal on kõrgema prioriteediga.
 
-# Teenuste haldamine
+##Teenuste haldamine
 
 Teenuseid on kõige mugavam hallata (otsida, muuta jne) Drupali “Sisu” leheküljel. Leiad selle Drupali põhimenüüst. 
 
@@ -96,7 +96,7 @@ Kui kasutaja logib sisse, siis peab ta tegema parooli muutmiseks järgmised samm
 3. kasutaja suunatakse lehele, kus peab parooli muutma. parooli muutmiseks peab ta sisestama ka oma vana parooli.
 4. Kasutajaparool peab olema vähemalt 12-tähemärgiline ning sisaldama nii suuri kui ka väikeseid tähti, tähemärke ning numbreid
 
-#Kasutajatugi
+##Kasutajatugi
 
 * Teenuste kaardistamise ja kirjeldamisega seotud materjalid leiad siit: https://github.com/MKM-ITAO/riigiteenused
 * Probleemid ja ettepanekud saab lisada siia: https://github.com/MKM-ITAO/riigiteenused/issues või kirjutades aadressil riigiteenused@mkm.ee
