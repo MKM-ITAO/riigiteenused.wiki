@@ -88,7 +88,7 @@ Kuvatud on info teenuse staatuse, avaldaja ja avaldamise kuupäeva kohta.
 
 __Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki „haldusala teenused“ alt__ (kirjeldused on esialgsed ning võivad muutuda): https://www.mkm.ee/et/teenuste-otsing "https://www.mkm.ee/et/teenuste-otsing"
 
-#Oma parooli muutmine
+##Oma parooli muutmine
 
 Kui kasutaja logib sisse, siis peab ta tegema parooli muutmiseks järgmised sammud:
 1. päises on kuvatud tema kasutajanimi > vajutama sellele
