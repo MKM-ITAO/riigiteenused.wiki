@@ -12,5 +12,5 @@ Teemad, mille kohta infot leiad:
        - [maksumus](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
        - [kliendi ajakulu](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
 
-- [Juhend andmete allalaadimiseks excelina](https://github.com/MKM-ITAO/riigiteenused/wiki/Andmete-allalaadimine)
+- [Juhend andmete allalaadimiseks](https://github.com/MKM-ITAO/riigiteenused/wiki/Andmete-allalaadimine)
 - [Juhend teenuste sisestamiseks ja haldamiseks](https://github.com/MKM-ITAO/riigiteenused/wiki/Teenuste-sisestamine-ja-haldamine)
