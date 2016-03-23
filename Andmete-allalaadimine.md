@@ -6,7 +6,7 @@ Riigiteenuste andmeid on võimalik masinloetaval kujul alla laadida. Andmed masi
 
 - Kui tahad alla laadida ainult ühe asutuse andmeid, on link selline: https://www.riigiteenused.ee/api/et/all/allasutus, näiteks Tarbijakaitseameti teenused on siin: https://www.riigiteenused.ee/api/et/all/tarbijakaitseamet, RIA teenused on siin: https://www.riigiteenused.ee/api/et/all/Riigi%20Infos%C3%BCsteemi%20Amet%20(RIA). Oluline on kasutada nime, mis on iga teenuse kirjelduse JSONis andmeväljal "allasutus".
 
-##Excelis alla laadimine
+##Excelina alla laadimine
 
 Kataloogi andmete masinloetaval kujul andmete excelis allalaadimiseks on tee nii: 
 - kopeeri API link (https://www.riigiteenused.ee/api/et/all või ainult asutuse/ministeeriumi teenuste kirjelduste link) ning kleebi link siia: http://www.convertcsv.com/json-to-csv.htm ("Option 2 - Enter an URL")
