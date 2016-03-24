@@ -1,7 +1,7 @@
 Teenuste kohta statistika kogumise eesmärk on hakata hindama teenuste kvaliteedi ja kulude suhet:
-- kas investeering e-kanalisse on muutnud teenuse osutamise odavamaks, vähem ajakulukaks ning kliendisõbralikumaks
-- millised teenused ühe teenuse tüübi lõikes kõrgema rahulolu/kulu suhtega, millised madalama
-- milline on riigi võimekus (mis koguses ja millise kvaliteediga) teenuseid pakkuda
+- kas investeering e-kanalisse on muutnud teenuse osutamise odavamaks, vähem ajakulukaks ning kliendisõbralikumaks?
+- millised teenused ühe teenuse tüübi lõikes kõrgema rahulolu/kulu suhtega, millised madalama?
+- milline on riigi võimekus (mis koguses ja millise kvaliteediga) teenuseid pakkuda?
 
 Teenuste statistikat mõõdetakse üldjuhul __täisaasta__ kohta. Näiteks teenuse maksumuse ja osutamiste arvu puhul tuleb sisestada info ainult täisaasta kohta (st kõige uuem info nende näitajate kohta saab olla eelmise aasta kohta). Kliendi rahulolu ja ajakulu võib uuendada tihemini, kui seda mõõdetakse rohkem kui üks kord aastas.
 
