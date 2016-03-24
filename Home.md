@@ -17,4 +17,4 @@ Teemad, mille kohta infot leiad:
 
 ##Kataloogi järgmine versioon
 
-Teenuste kataloogi iteratsiooni 2 jaoks oleme kokku pannud esialgse ärinõuete dokumendi, mis põhineb praeguse riigiteenuste rakenduse nõuetel. Dokumenti on täiendatud [githubis](https://github.com/MKM-ITAO/riigiteenused/issues) oleva tagasiside põhjal. Kui tahad dokumenti kommenteerida, siis palun kirjuta aadressile riigiteenused@mkm.ee (saadame lingi dokumendile).
+Teenuste kataloogi teise iteratsiooni jaoks oleme kokku pannud esialgse ärinõuete dokumendi, mis põhineb praeguse riigiteenuste rakenduse nõuetel. Dokumenti on täiendatud [githubis](https://github.com/MKM-ITAO/riigiteenused/issues) oleva tagasiside põhjal. Kui tahad dokumenti kommenteerida, siis palun kirjuta aadressile riigiteenused@mkm.ee (saadame lingi dokumendile).
