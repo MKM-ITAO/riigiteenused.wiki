@@ -14,3 +14,7 @@ Teemad, mille kohta infot leiad:
 
 - [Juhend andmete allalaadimiseks](https://github.com/MKM-ITAO/riigiteenused/wiki/Andmete-allalaadimine)
 - [Juhend teenuste sisestamiseks ja haldamiseks](https://github.com/MKM-ITAO/riigiteenused/wiki/Teenuste-sisestamine-ja-haldamine)
+
+##Kataloogi järgmine versioon
+
+Teenuste kataloogi iteratsiooni 2 jaoks oleme kokku pannud esialgse ärinõuete dokumendi, mis põhineb praeguse riigiteenuste rakenduse nõuetel. Dokumenti on täiendatud [githubis](https://github.com/MKM-ITAO/riigiteenused/issues) oleva tagasiside põhjal. Kui tahad dokumenti kommenteerida, siis palun kirjuta aadressile riigiteenused@mkm.ee (saadame lingi dokumendile).
