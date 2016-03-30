@@ -2,7 +2,7 @@
 
 Esiteks tuleb öelda, et teenuse definitsiooni, mis kataks 100% teenuseid, pole meie veel suutnud luua. Küll aga oskame anda definitsiooni ja kirjelduse, mis katab umbes 80% juhtumeid. Aja jooksul ja erandite ilmumisel saame muuta definitsiooni täpsemaks.
 
-Teenuse mõiste sisustamisel oleme lähtunud "Avalike teenuste korraldamise rohelises raamatus" toodud mõistest: __teenus, mida riik või kohalik omavalitsus või avalikku ülesannet täitev eraõiguslik isik pakub isikule, sh ettevõtjale, isiku algatusel (sh võimalikul algatusel) tema seadusest tulenevate kohustuste täitmiseks või õiguste kasutamise võimaldamiseks__. Teenus peab looma kliendile väärtust (NB! klint ei pea alati olema see, kes otseselt teenust tarbib, näiteks korrarikkuja minemaviimisel saavad väärtust kõrvalseisjad). Kui teenus kliendile väärtust ei loo, tuleb teenus kinni panna.
+Teenuse mõiste sisustamisel oleme lähtunud "Avalike teenuste korraldamise rohelises raamatus" toodud mõistest: __teenus, mida riik või kohalik omavalitsus või avalikku ülesannet täitev eraõiguslik isik pakub isikule, sh ettevõtjale, isiku algatusel (sh võimalikul algatusel) tema seadusest tulenevate kohustuste täitmiseks või õiguste kasutamise võimaldamiseks__. Teenus peab looma kliendile väärtust (NB! klient ei pea alati olema see, kes otseselt teenust tarbib, näiteks korrarikkuja minemaviimisel saavad väärtust kõrvalseisjad). Kui teenus kliendile väärtust ei loo, tuleb teenus kinni panna.
 
 Lisaks on oluline kontakt kliendiga: teenus peaks üldjuhul sisaldama mingit tegevust, mida klient saab/peab tegema või temaga tehakse. Klassikaliseks näiteks on loa taotlemine. 
 
