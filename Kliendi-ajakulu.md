@@ -8,4 +8,6 @@ Mõningatel juhtudel võivad eeltoodud kaks näitajat omada sama väärtust. Nä
 
 __- Otsese teenuse tarbimise aja__ mõõtmine kanalite lõikes:
 
-      - e-iseteenindus - 
+      - e-iseteenindus - keskmine (hea, kui oleks mediaankeskmine) aeg alates sellest, kui klient logis keskkonda sisse kuni teenuse tarbimise lõppemiseni (nt vajutas nupule "Esita"). 
+      - eesti.ee - sama, mis e-iseteeninduse puhul. 
+      - veebileht - oleneb teenuse sisust. Kui teenuse sisuks on vormi täitmine, siis tuleks mõõta aega, mis kulus vormi täitmisele. Seda on võimalik teha, kui kasutaja liikumist veebilehel kuidagi logitakse. Kui teenuse sisuks on ainult info saamine (nt artikli lugemine), siis 
