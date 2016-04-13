@@ -6,9 +6,9 @@ Kliendi ajakulu saab mõõta kahest aspektist:
 
 Mõningatel juhtudel võivad eeltoodud kaks näitajat omada sama väärtust. Näiteks kui kõnekeskusesse helistades saab klient kohe vastuse, on nii otsene kui ka kogu aeg ühe ja sama väärtusega.
 
-__- Otsese teenuse tarbimise aja__ mõõtmise metoodika kanalite lõikes:
+__Otsese teenuse tarbimise aja__ mõõtmise metoodika kanalite lõikes:
 
-      - __e-iseteenindus__ - keskmine (hea, kui oleks mediaankeskmine) aeg alates sellest, kui klient logis keskkonda sisse kuni teenuse tarbimise lõppemiseni (nt vajutas nupule "Esita"). 
+   - __e-iseteenindus__ - keskmine (hea, kui oleks mediaankeskmine) aeg alates sellest, kui klient logis keskkonda sisse kuni teenuse tarbimise lõppemiseni (nt vajutas nupule "Esita"). 
 
       - __eesti.ee__ - sama, mis e-iseteeninduse puhul. 
 
