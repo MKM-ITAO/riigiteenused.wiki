@@ -22,3 +22,6 @@ __Otsese teenuse tarbimise aja__ mõõtmise metoodika kanalite lõikes:
    - __post__ - postitamisega seotud ajakulu (lisaks ka postkontorisse mineku ajakulu) ning postitamisele eelnev ajakulu (näiteks avalduse täitmisele eelnev ajakulu). Jällegi tuleks ajakuluks võtta kõigi toimingute keskmine (mediaankeskmine) ajakulu.
    - __letiteenindus büroos__ - koosneb mitmest komponendist: kliendi ajakulu büroosse minekul ja sealt koju/tööle tagasi minemiseks, kliendi ajakulu büroos olekul (ootejärjekorras seismine + teenuse tarbimine). Kui teenuse tarbimisele eelnevad mingid tegevused (näiteks avalduse täitmine kodus), siis tuleks ka see aeg ajakulu hulka lisada. Jällegi tuleks ajakuluks võtta kõigi toimingute keskmine (mediaankeskmine) ajakulu.
    - __kliendi juures__ - ajakulu, mis kulub kliendil teenuse tarbimiseks ja eelnevate tegevuste tegemiseks (nt peab eelnevalt taotluse/avalduse täitma). Jällegi tuleks ajakuluks võtta kõigi toimingute keskmine (mediaankeskmine) ajakulu.
+
+
+__Kogu kliendi ajakulu__ mõõtmise metoodika on suhteliselt lihtne. Lisaks eeltoodud otsesele ajakulule arvestatakse selle hulka ka ajakulu, mil klient on passiivne (aeg, mil asutus menetleb) kuni teenuse lõpptulemi kättesaamiseni (nt otsuse kättesaamiseni). 
