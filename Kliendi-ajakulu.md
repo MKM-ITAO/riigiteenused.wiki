@@ -6,5 +6,5 @@ Kliendi ajakulu saab mõõta kahest aspektist:
 
 Mõningatel juhtudel võivad eeltoodud kaks näitajat omada sama väärtust. Näiteks kui kõnekeskusesse helistades saab klient kohe vastuse, on nii otsene kui ka kogu aeg ühe ja sama väärtusega.
 
-_- Otsese teenuse tarbimise aja__ mõõtmine kanalite lõikes:
+__- Otsese teenuse tarbimise aja__ mõõtmine kanalite lõikes:
       - e-iseteenindus - 
