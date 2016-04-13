@@ -7,8 +7,11 @@ Kliendi ajakulu saab mõõta kahest aspektist:
 Mõningatel juhtudel võivad eeltoodud kaks näitajat omada sama väärtust. Näiteks kui kõnekeskusesse helistades saab klient kohe vastuse, on nii otsene kui ka kogu aeg ühe ja sama väärtusega.
 
 __- Otsese teenuse tarbimise aja__ mõõtmise metoodika kanalite lõikes:
+
       - __e-iseteenindus__ - keskmine (hea, kui oleks mediaankeskmine) aeg alates sellest, kui klient logis keskkonda sisse kuni teenuse tarbimise lõppemiseni (nt vajutas nupule "Esita"). 
+
       - __eesti.ee__ - sama, mis e-iseteeninduse puhul. 
+
       - __veebileht__ - oleneb teenuse sisust. Kui teenuse sisuks on vormi täitmine, siis tuleks mõõta aega, mis kulus vormi täitmisele. Seda on võimalik teha, kui kasutaja liikumist veebilehel kuidagi logitakse. Kui teenuse sisuks on ainult info saamine (nt artikli lugemine), siis võib aluseks võtta keskmise (hea, kui mediaankeskmise) kodulehe kasutaja sessiooni pikkuse.
        - __nutirakendus__ - sama, mis e-iseteenindusel
        - __digitelevisioon__ - kuna siin on ajakulu tegelikult aeg, millal klient saab väärtust (näiteks vaatas ETVd), siis seda ajakulu ei saa lugeda kuluks. Ajakuluks võib märkida keskmise (mediaankeskmise) sessiooni pikkuse.
