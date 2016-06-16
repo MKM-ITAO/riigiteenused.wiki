@@ -25,3 +25,5 @@ __Otsese teenuse tarbimise aja__ mõõtmise metoodika kanalite lõikes:
 
 
 __Kogu kliendi ajakulu__ mõõtmise metoodika on suhteliselt lihtne. Lisaks eeltoodud otsesele ajakulule arvestatakse selle hulka ka ajakulu, mil klient on passiivne (aeg, mil asutus menetleb) kuni teenuse lõpptulemi kättesaamiseni (nt otsuse kättesaamiseni). 
+
+__Ajakulu suure varieeruvuse korral__ võib hetkel ajakulu kataloogi märkimata jätta, kuna see võib anda vale indikatsiooni klientidele. Näiteks kuju teenust osutati aastas neli korda ning iga korra ajakulu oli järgmine: 2h, 3h, 50h, 60h. Keskmine oleks sellel juhul 28.75h, mis ei rahuldaks neid, kellel läks kordi vähem aega, kui ka neid, kellel kulus kordi rohkem aega. Üldjuhul võib olla sel juhul tegemist järelevalveliste teenustega, mille kestvus sõltub paljudest faktoritest, mis ei ole teenuse osutaja kontrollitav. Kui kellelgi on selliseid teenuseid ning selle ajakulu on mõõdetud, siis palun ajakulu info saata meilile riigiteenused@mkm.ee. Reaalsete andmete pealt oleks võimalik välja mõelda, kuidas selliste teenuste ajakulu kuvada.
