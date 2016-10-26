@@ -1,0 +1,1 @@
+Boolean is service description published or not
