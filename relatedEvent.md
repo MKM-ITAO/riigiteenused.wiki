@@ -1,0 +1,1 @@
+Life or business event when client needs to consume service
