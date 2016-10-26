@@ -1,0 +1,1 @@
+Service statistics. Consists of: nr of transactions per year, user satisfaction, net time client spent, total time client spent, total time client spent, cost to authority
