@@ -1,0 +1,1 @@
+Output of the service: reference to service ID-s which could be consumed after consumption of this service.
