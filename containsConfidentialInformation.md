@@ -1,0 +1,1 @@
+If service uses confidential (personal, private information which is not public by default) information.
