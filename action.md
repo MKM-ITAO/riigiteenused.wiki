@@ -1,0 +1,1 @@
+Action with which service is related to in strategic level
