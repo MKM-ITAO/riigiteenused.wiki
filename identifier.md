@@ -1,0 +1,1 @@
+Identifier of service (consist of abbrevation of authority and nr of service)
