@@ -89,6 +89,16 @@ Teenuste kanalite tüübid ja prioriteedid on järgmised:
 
 Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele kasutaja suunatakse ja millist teenuse kanali tüüpi kuvatakse välja otsingutulemustes. Näiteks - kui teenusel on nii e-iseteenindus kui ka eesti.ee lehekülg, siis suunatakse kasutaja e-iseteenindusse, sest antud kanal on kõrgema prioriteediga.
 
+##Teenuste tõlkimine
+
+Ava kirjeldatud teenuskaart ning vajuta nupule "Tõlge".
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/teenuste%20t%C3%B5lkimine.png?raw=true)
+
+Jõuad tõlkimise vahelehele, kus saab kas 1.lisada tõlke "Lisa" või 2. muuta juba olemasolevat tõlget "Muuda". 
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/teenuste%20t%C3%B5lkimine%20vol%202.png)
+
 ##Teenuste haldamine
 
 Teenuseid on kõige mugavam hallata (otsida, muuta jne) Drupali “Sisu” leheküljel. Leiad selle Drupali põhimenüüst. 
