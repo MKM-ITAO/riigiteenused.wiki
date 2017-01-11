@@ -48,8 +48,8 @@ Kui teenuse kanali kohta kogutakse alljärgnevat statistikat, siis sisestada nä
 - Seotud dokumendid – dokumendid, mis peavad kliendil olemas olema, et teenust tarbida (nt pass/ID kaart, mingisugune luba).
 - __Regulatsioon__ – kohustuslikud väljad. Antud välja tuleb sisestada seaduse/määruse/juhendi vms pealkiri, URL ning tüüp, mis reguleerivad  teenuse pakkumist.
 - **Muudatust vajav (Asenda, Lihtsusta, Korrasta, Uuenda)** - kohustuslik väli. Teenus on aktiivne, kuid on teada, et teenus vajab ümbertegemist (hetkel ei pruugi teada olla, millal ümber tehakse). Teenuse kirjeldus on kliendile kuvatud, tema ei näe märget muudatust vajav.
-- **Hädaolukorra seadusega seotud teenus** - kohustuslik väli. 
-- **Riigikaitse starateegiaga seotud teenus**- kohustuslik väli.
+- **Hädaolukorra seadusega seotud teenus** - kohustuslik väli. Valida vastavalt teenusele. Vaikimisi on valitud "ei".
+- **Riigikaitse starateegiaga seotud teenus**- kohustuslik väli.  Valida vastavalt teenusele. Vaikimisi on valitud "ei".
 - RIHA viitenumber - RIHA viitenumber RIHAs registreeritud infosüsteemidele/ x-tee teenustele, mis otseselt toetavad teenuse osutamist.
 - Asutuse eesmärk - millist asutuse eesmärki aitab teenus saavutada. 
 - Meede, mida teenus aitab saavutada - millist meedet aitab teenuse saavutada
