@@ -1,6 +1,6 @@
 ##Sisselogimine
 
-Rakendusse sisselogimiseks peab sul olema kasutajatunnus ja parool. Kui sul need puuduvad, siis pöördu rakenduse administraatori poole (riigiteenused@mkm.ee e-posti aadressi vahendusel saates vastava taotluse märkides enda ees- ja perekonnanimi ning asutuse nime, mida esindatakse).
+Rakendusse sisselogimine käib kas ID-kaardi või mobiil-IDga.
 
 Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on kuvatud sisselogimise vorm. Pärast rakendusse sisse logimist on lehe päises kuvatud Drupali põhimenüü:
 
@@ -11,46 +11,56 @@ Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on
 Uue teenuse loomiseks valida __„Lisa uus teenus“__, mis asub lehekülje päises.  
 
 Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väljad koos seletustega:
-- __Allasutus__ - väärtuse valimine on kohustuslik juhul kui pole vaikimisi juba määratud Teenus kuvatakse välja valitud allasutuse all.
+- __Allasutus__ - väärtuse valimine on kohustuslik juhul kui pole vaikimisi juba määratud. Teenus kuvatakse välja valitud allasutuse alt.
+- Allasutuse registrikood - väärtus on vaikimisi määratud
 - Osakond / Üksus – teenuse osutaja osakond
 - Lisainfo ja märkused teenuse osutaja kohta  – täiendav info teenuse osutaja kohta
-- Sündmus –  elu –või ärisüdmus, millega teenus on seotud (nt. lapse sünd, ettevõtte asutamine). Lisada juhul, kui asutus on määratlenud elu- või ärisündmused inimeste elus. 
+- __Teenuse pealkiri__ - kohustuslik väli. Maksimum tähemärkide arv on 120 tähemärki. Teenuse nimi kuvatakse kasutajale välja statistika ja otsingu vaadetes. Teenuse nime sõnastamisel panna rõhku kliendivaatele: „mida klient peab/saab teha?“. Vältida ametniku vaadet teenustele: andmine, väljastamine, menetlemine, rakendamine, korraldamine läbivaatamine vms. 
+- Sündmus –  elu –või ärisündmus, millega teenus on seotud (nt. lapse sünd, ettevõtte asutamine). Lisada juhul, kui asutus on määratlenud elu- või ärisündmused inimeste elus. 
 - __Teenuse prefix__ - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
 - __Tunnus__  - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
-- __Avaliku teenuse nimi__ - kohustuslik väli. Maksimum tähemärkide arv on 80 tähemärki. Teenuse nimi kuvatakse kasutajale välja statistika ja otsingu vaadetes. Teenuse nime sõnastamisel panna rõhku kliendivaatele: „mida klient peab/saab teha?“. Vältida ametniku vaadet teenustele: andmine, väljastamine, menetlemine, rakendamine, korraldamine läbivaatamine vms. 
 - __Kirjeldus__ – kohustuslik väli, mis kuvatakse kasutajale teenuste otsingu tulemuste vaates teenuse lühikirjeldusena (maksimum tähemärkide arv on 245 tähemärki).  Teenuse kirjeldus peaks andma edasi selle informatsiooni, mis pealkirja ei mahtunud, aga mis on vajalik kliendile koheseks otsustamiseks, kas see teenus on tema jaoks või mitte. 
-- __Sihtgrupp__ - kohustuslik väli, mis kuvatakse kasutajale  teenuste otsingu tulemuste vaates. Sihtgrupp näitab, kellele teenus on suunatud. 
-- __Tegevusvaldkond__ – kohustuslik väli, näitab asutuse/ministeeriumi tegevusvaldkonda, millega teenus on seotud. Tegevusvaldkondi on peaadministraatoril (MKMil) võimalik vajadusel juurde lisada/muuta.
+- __Sihtrühm__ - kohustuslik väli, mis kuvatakse kasutajale  teenuste otsingu tulemuste vaates. Sihtgrupp näitab, kellele teenus on suunatud. 
+- __Ülem- ja alamtegevusvaldkond__ – kohustuslik väli, näitab asutuse/ministeeriumi tegevusvaldkonda, millega teenus on seotud. 
 - __Teenuse tüüp__ - kohustuslik väli, mis kuvatakse kasutajale  teenuste otsingu tulemuste vaates. Võimalik vajadusel peaadministraatoril (MKMil) juurde lisada/muuta. Ühiste tunnuste või omaduste järgi eristatav rühm. Tegevusel või tulemil põhinev rühm. 
 - Lisainfo ja märkused teenuse üldandmete kohta – täiendav info teenuse üldandmete kohta
 - Nimi – teenuse omaniku nimi
 - Ametinimetus – teenuse omaniku ametinimetus
 - Telefon – teenuse omaniku telefon
-- E-mail – teenuse omaniku e-mail
+- E-psot – teenuse omaniku e-mail
 - Lisainfo ja märkused teenuse vastutaja / omaniku kohta – täiendav info teenuse omaniku kohta
 - Mõõtmismetoodika kirjeldus – kirjeldus teenuste mõõtmisel kasutatud meetoditest
 - __Mõõtmise aasta ja kanalid:__
-    + Ühele teenusele saab lisada statistikat erinevate aastate lõikes. Uue aasta lisamiseks vajuta nuppu “lisa uus”. Samuti on võimalik lisatud aastat eemaldada.
-    + Ühele teenusele saab lisada rohkem, kui ühe kanali. Uue kanali lisamiseks vajuta plokis „Mõõtmise aasta ja kanalid“ nuppu “lisa uus“. Samuti on võimalik lisatud kanalit eemaldada.
-    + __Kanal__ – kohustuslik väli. Kanal, mille kaudu teenust osutatakse. Kui teenuse kanali kohta kogutakse alljärgnevat statistikat, siis sisestada näitaja kohta arvväärtus (mittenumbrilisi väärtusi sisestades ilmub salvestamisel veateade). Statistikat kogutakse konkreetse mõõtmise aasta kohta tervikuna. Näitajad, mille kohta statistikat sisestada:
-        * [Osutamiste arv (kordades)](https://github.com/MKM-ITAO/riigiteenused/wiki/Osutamiste-arv)
-        * [Aasta rahulolu (%)](https://github.com/MKM-ITAO/riigiteenused/wiki/Rahulolu)
-        * [Aasta halduskulu (€, asutuse palga- ja halduskulud, mis on seotud teenuse osutamisega. Täpne metoodika on väljatöötamisel)](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
-        * [Ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
-    + __Viide teenusele__ – kohustuslik väli, kui väli „Kanal“ on valitud.  Antud välja tuleb sisestada teenuse veebi aadress/URL (keskkond, kus kasutaja saab teenust kasutada või siis teenuse kohta lisainformatsiooni lugeda). 
-- __Makse__ – kohustuslik väli. Näitab ära, kas teenus on tasuta, tuleb tasuda teenustasu või riigilõivu. 
-- Eeltingimused –milline teenus(ed) peab/vad olema tarbitud enne, kui antud teenust saab tarbida (nt peab olema juriidiline isik, peab olema mingi luba, läbitud koolitus/arstlik kontroll jne)
-- Järeltingimused – millised järeltingimusi teenuse tarbimine loob. Ehk millistele teenustele on selle teenuse tarbimine eeltingimuseks.  
+ Ühele teenusele saab lisada statistikat erinevate aastate lõikes. Uue aasta lisamiseks vajuta nuppu “lisa uus”. Samuti on võimalik lisatud aastat eemaldada.
+Ühele teenusele saab lisada rohkem, kui ühe kanali. Uue kanali lisamiseks vajuta plokis „Mõõtmise aasta ja kanalid“ nuppu “lisa uus“. Samuti on võimalik lisatud kanalit eemaldada.
+    + __Kanal__ – kohustuslik väli. Kanal, mille kaudu teenust osutatakse. 
+    + __Viide teenusele__ – kohustuslik väli.  Antud välja tuleb sisestada teenuse veebi aadress/URL (keskkond, kus kasutaja saab teenust kasutada või siis teenuse kohta lisainformatsiooni lugeda). 
+    - __Makse__ – kohustuslik väli. Näitab ära, kas teenuse kanal on tasuta, tuleb tasuda teenustasu või riigilõivu. 
+
+Kui teenuse kanali kohta kogutakse alljärgnevat statistikat, siis sisestada näitaja kohta arvväärtus (mittenumbrilisi väärtusi sisestades ilmub salvestamisel veateade). Statistikat kogutakse konkreetse mõõtmise aasta kohta tervikuna. Statistika sisestamisel on kohustuslik määrata ka aasta, mille kohta statistika käib.  Näitajad, mille kohta statistikat sisestada:
+      *  [Osutamiste arv (kordades)](https://github.com/MKM-ITAO/riigiteenused/wiki/Osutamiste-arv)
+      *  [Aasta rahulolu (%)](https://github.com/MKM-ITAO/riigiteenused/wiki/Rahulolu)
+      *  [Aasta halduskulu (€, asutuse palga- ja halduskulud, mis on seotud teenuse osutamisega. Täpne metoodika on väljatöötamisel)](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
+      *  [Otsene ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
+      *  [Kogu ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
+- Teenus kasutab konfidentsiaalseid andmeid - Linnutada, kui teenuse osutamiseks kasutatakse infot, mis ei ole avalik isikuandmete kaitse seaduse alusel.
+- Eeltingimused – milline tingimused peavad olema täidetud või millised teenused peavad olema tarbitud enne, kui antud teenust saab tarbida (nt peab olema juriidiline isik, peab olema mingi luba, läbitud koolitus/arstlik kontroll jne)
 - Seotud dokumendid – dokumendid, mis peavad kliendil olemas olema, et teenust tarbida (nt pass/ID kaart, mingisugune luba).
-- __Regulatsioon__ – kohustuslik väli. Antud välja tuleb sisestada URL seadustele / määrustele/juhenditele, mis reguleerivad  teenuse pakkumist.
-- __Teenuse seisund__ – kohustuslik väli. Kokku on neli erinevat seisundit:
-          - Loomisel - teenus/teenuse kirjeldus on loomisel (pole veel täielikult valmis) ning seda ei avalikustata kasutajale. 
+- __Regulatsioon__ – kohustuslikud väljad. Antud välja tuleb sisestada seaduse/määruse/juhendi vms pealkiri, URL ning tüüp, mis reguleerivad  teenuse pakkumist.
+- **Muudatust vajav (Asenda, Lihtsusta, Korrasta, Uuenda)** - kohustuslik väli. Teenus on aktiivne, kuid on teada, et teenus vajab ümbertegemist (hetkel ei pruugi teada olla, millal ümber tehakse). Teenuse kirjeldus on kliendile kuvatud, tema ei näe märget muudatust vajav.
+- **Hädaolukorra seadusega seotud teenus** - kohustuslik väli. 
+- **Riigikaitse starateegiaga seotud teenus**- kohustuslik väli.
+- RIHA viitenumber - RIHA viitenumber RIHAs registreeritud infosüsteemidele/ x-tee teenustele, mis otseselt toetavad teenuse osutamist.
+- Asutuse eesmärk - millist asutuse eesmärki aitab teenus saavutada. 
+- Meede, mida teenus aitab saavutada - millist meedet aitab teenuse saavutada
+- Tegevus - tegevus, mida teenus aitab saavutada (Rahandusministeeriumi strateegilise juhtimise mõistes)
+- __Teenuse seisund__ – kohustuslik väli. Kokku on kolm erinevat seisundit:
+          - Loomisel - teenus on loomisel (pole veel täielikult valmis), kuid teenuse kirjeldus on avalikustatud kasutajatele. 
           - Aktiivne - teenus on valmis ja kasutajale avalik. 
           - Arhiveeritud - teenus ei ole enam kasutusel ning selle kirjeldust kasutajale ei avalikustata. 
-          - Muudatust vajav (Asenda, Lihtsusta, Korrasta, Uuenda) - teenus on aktiivne, kuid on teada, et teenus vajab ümbertegemist (hetkel ei pruugi teada olla, millal ümber tehakse). Teenuse kirjeldus on kliendile kuvatud, tema ei näe märget muudatust vajav.
-- Teenuse aegumise kuupäev - antud kuupäeva saabumisel teenus pole enam avalik kasutajale. Teenus saab pärast kuupäeva seisundi “arhiveeritud”.
-- Funktsioon – millist asutusele seadusega pandud eesmärki aitab teenus saavutada. 
-- Lisainfo ja märkused – lisainfo ja märkused makse, eel-, järeltingimuse, regulatsiooni, seisundi  kohta.
+          
+- Teenuse lõppemise tähtaeg - antud kuupäeva saabumisel teenus pole enam avalik kasutajale. Teenus saab pärast kuupäeva seisundi “arhiveeritud”.
+- Lisainfo ja märkused – lisainfo ja märkused eeltingimuse, seotud dokumendid, regulatsiooni, seisundi  vms kohta.
 
 Kirjeldatud teenuste avaldamine:
 
