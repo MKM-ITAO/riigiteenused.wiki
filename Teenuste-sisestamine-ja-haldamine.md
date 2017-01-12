@@ -110,11 +110,11 @@ Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele ka
 
 ##Teenuste tõlkimine
 
-1. Ava kirjeldatud teenuse teenuskaart ning vajuta nupule "Tõlge": 
+1.Ava kirjeldatud teenuse teenuskaart ning vajuta nupule "Tõlge": 
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/veel%20t%C3%B5lkimist.png?raw=true)
 
-2.  Jõuad tõlkimise vahelehele, kus saab kas:
+2.Jõuad tõlkimise vahelehele, kus saab kas:
  * lisada tõlke "Lisa" nupule vajutades või 
  * muuta juba olemasolevat tõlget vajutades nuppu "Muuda". 
 
