@@ -37,9 +37,9 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
     + __Viide teenusele__ – kohustuslik väli.  Antud välja tuleb sisestada teenuse veebi aadress/URL (keskkond, kus kasutaja saab teenust kasutada või siis teenuse kohta lisainformatsiooni lugeda). 
     - __Makse__ – kohustuslik väli. Näitab ära, kas teenuse kanal on tasuta, tuleb tasuda teenustasu või riigilõivu. 
 
-Kui teenuse kanali kohta kogutakse alljärgnevat statistikat, siis sisestada näitaja kohta arvväärtus (mittenumbrilisi väärtusi sisestades ilmub salvestamisel veateade). Statistikat kogutakse konkreetse mõõtmise aasta kohta tervikuna. Statistika sisestamisel on kohustuslik määrata ka aasta, mille kohta statistika käib. 
++ Kui teenuse kanali kohta kogutakse alljärgnevat statistikat, siis sisestada näitaja kohta arvväärtus (mittenumbrilisi väärtusi sisestades ilmub salvestamisel veateade). Statistikat kogutakse konkreetse mõõtmise aasta kohta tervikuna. Statistika sisestamisel on kohustuslik määrata ka aasta, mille kohta statistika käib. 
 Näitajad, mille kohta statistikat sisestada:
-  +  [Osutamiste arv (kordades)](https://github.com/MKM-ITAO/riigiteenused/wiki/Osutamiste-arv)
+ -  [Osutamiste arv (kordades)](https://github.com/MKM-ITAO/riigiteenused/wiki/Osutamiste-arv)
  -  [Aasta rahulolu (%)](https://github.com/MKM-ITAO/riigiteenused/wiki/Rahulolu)
 -  [Aasta halduskulu (€, asutuse palga- ja halduskulud, mis on seotud teenuse osutamisega. Täpne metoodika on väljatöötamisel)](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
 -  [Otsene ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
