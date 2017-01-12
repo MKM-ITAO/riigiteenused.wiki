@@ -20,9 +20,9 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
 - __Teenuse prefix__ - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
 - __Tunnus__  - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
 - __Kirjeldus__ – kohustuslik väli, mis kuvatakse kasutajale teenuste otsingu tulemuste vaates teenuse lühikirjeldusena (maksimum tähemärkide arv on 245 tähemärki).  Teenuse kirjeldus peaks andma edasi selle informatsiooni, mis pealkirja ei mahtunud, aga mis on vajalik kliendile koheseks otsustamiseks, kas see teenus on tema jaoks või mitte. 
-- __Sihtrühm__ - kohustuslik väli, mis kuvatakse kasutajale  teenuste otsingu tulemuste vaates. Sihtgrupp näitab, kellele teenus on suunatud. 
+- __Sihtrühm__ - kohustuslik väli, mis kuvatakse kasutajale  teenuste otsingu tulemuste vaates. Sihtrühm näitab, kellele teenus on suunatud. 
 - __Ülem- ja alamtegevusvaldkond__ – kohustuslik väli, näitab asutuse/ministeeriumi tegevusvaldkonda, millega teenus on seotud. 
-- __Teenuse tüüp__ - kohustuslik väli, mis kuvatakse kasutajale  teenuste otsingu tulemuste vaates. Võimalik vajadusel peaadministraatoril (MKMil) juurde lisada/muuta. Ühiste tunnuste või omaduste järgi eristatav rühm. Tegevusel või tulemil põhinev rühm. 
+- __Teenuse tüüp__ - kohustuslik väli, mis kuvatakse kasutajale  teenuste otsingu tulemuste vaates. Ühiste tunnuste või omaduste järgi eristatav rühm. Tegevusel või tulemil põhinev rühm. 
 - Lisainfo ja märkused teenuse üldandmete kohta – täiendav info teenuse üldandmete kohta
 - Nimi – teenuse omaniku nimi
 - Ametinimetus – teenuse omaniku ametinimetus
@@ -37,7 +37,8 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
     + __Viide teenusele__ – kohustuslik väli.  Antud välja tuleb sisestada teenuse veebi aadress/URL (keskkond, kus kasutaja saab teenust kasutada või siis teenuse kohta lisainformatsiooni lugeda). 
     - __Makse__ – kohustuslik väli. Näitab ära, kas teenuse kanal on tasuta, tuleb tasuda teenustasu või riigilõivu. 
 
-Kui teenuse kanali kohta kogutakse alljärgnevat statistikat, siis sisestada näitaja kohta arvväärtus (mittenumbrilisi väärtusi sisestades ilmub salvestamisel veateade). Statistikat kogutakse konkreetse mõõtmise aasta kohta tervikuna. Statistika sisestamisel on kohustuslik määrata ka aasta, mille kohta statistika käib.  Näitajad, mille kohta statistikat sisestada:
+Kui teenuse kanali kohta kogutakse alljärgnevat statistikat, siis sisestada näitaja kohta arvväärtus (mittenumbrilisi väärtusi sisestades ilmub salvestamisel veateade). Statistikat kogutakse konkreetse mõõtmise aasta kohta tervikuna. Statistika sisestamisel on kohustuslik määrata ka aasta, mille kohta statistika käib. 
+Näitajad, mille kohta statistikat sisestada:
       *  [Osutamiste arv (kordades)](https://github.com/MKM-ITAO/riigiteenused/wiki/Osutamiste-arv)
       *  [Aasta rahulolu (%)](https://github.com/MKM-ITAO/riigiteenused/wiki/Rahulolu)
       *  [Aasta halduskulu (€, asutuse palga- ja halduskulud, mis on seotud teenuse osutamisega. Täpne metoodika on väljatöötamisel)](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
@@ -76,16 +77,17 @@ Teenuste kanalite tüübid ja prioriteedid on järgmised:
 
 1. E-iseteenindus
 2. Eesti.ee
-3. Veebileht
-4. Nutirakendus
-5. Digitelevisioon
-6. E-post
-7. Tekstisõnum
+3. Veebileht/portaal
+4. Sotsiaalmeedia
+5. Nutirakendus
+6. Digitelevisioon
+7. E-post
 8. Telefon
 9. Faks
 10. Post
-11. Letiteenus büroos
-12. Kliendi juures
+11. Tekstisõnum
+12. Teenindusbüroo
+13. Kliendi juures
 
 Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele kasutaja suunatakse ja millist teenuse kanali tüüpi kuvatakse välja otsingutulemustes. Näiteks - kui teenusel on nii e-iseteenindus kui ka eesti.ee lehekülg, siis suunatakse kasutaja e-iseteenindusse, sest antud kanal on kõrgema prioriteediga.
 
