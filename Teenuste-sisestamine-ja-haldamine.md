@@ -39,7 +39,6 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
 
 Kui teenuse kanali kohta kogutakse alljärgnevat statistikat, siis sisestada näitaja kohta arvväärtus (mittenumbrilisi väärtusi sisestades ilmub salvestamisel veateade). Statistikat kogutakse konkreetse mõõtmise aasta kohta tervikuna. Statistika sisestamisel on kohustuslik määrata ka aasta, mille kohta statistika käib. 
 Näitajad, mille kohta statistikat sisestada:
-
   +  [Osutamiste arv (kordades)](https://github.com/MKM-ITAO/riigiteenused/wiki/Osutamiste-arv)
  -  [Aasta rahulolu (%)](https://github.com/MKM-ITAO/riigiteenused/wiki/Rahulolu)
 -  [Aasta halduskulu (€, asutuse palga- ja halduskulud, mis on seotud teenuse osutamisega. Täpne metoodika on väljatöötamisel)](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
