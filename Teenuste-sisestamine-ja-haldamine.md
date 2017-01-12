@@ -53,8 +53,8 @@ Näitajad, mille kohta statistikat sisestada:
 - **Riigikaitse starateegiaga seotud teenus**- kohustuslik väli.  Valida vastavalt teenusele. Vaikimisi on valitud "ei".
 - RIHA viitenumber - RIHA viitenumber RIHAs registreeritud infosüsteemidele/ x-tee teenustele, mis otseselt toetavad teenuse osutamist.
 - Asutuse eesmärk - millist asutuse eesmärki aitab teenus saavutada. 
-- Meede, mida teenus aitab saavutada - millist meedet aitab teenuse saavutada
-- Tegevus - tegevus, mida teenus aitab saavutada (Rahandusministeeriumi strateegilise juhtimise mõistes)
+- Meede, mida teenus aitab saavutada - millist meedet aitab teenus saavutada.
+- Tegevus - tegevus, mida teenus aitab saavutada (Rahandusministeeriumi strateegilise juhtimise mõistes).
 - __Teenuse seisund__ – kohustuslik väli. Kokku on kolm erinevat seisundit:
           - Loomisel - teenus on loomisel (pole veel täielikult valmis), kuid teenuse kirjeldus on avalikustatud kasutajatele. 
           - Aktiivne - teenus on valmis ja kasutajale avalik. 
