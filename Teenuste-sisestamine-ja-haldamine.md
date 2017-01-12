@@ -134,15 +134,6 @@ Kuvatud on info teenuse staatuse, avaldaja ja uuendamise kuupäeva kohta.
 
 __Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki „haldusala teenused“ alt__ (kirjeldused on esialgsed ning võivad muutuda): https://www.mkm.ee/et/teenuste-otsing "https://www.mkm.ee/et/teenuste-otsing"
 
-##Oma parooli muutmine
-
-Kui kasutaja logib sisse, siis peab ta tegema parooli muutmiseks järgmised sammud:
-
-1. päises on kuvatud tema kasutajanimi > vajutama sellele
-2. kasutaja suunatakse oma profiili lehele > alla lehe jaluses on kuvatud väike menüü > vajutama "muuda"
-3. kasutaja suunatakse lehele, kus peab parooli muutma. parooli muutmiseks peab ta sisestama ka oma vana parooli.
-4. Kasutajaparool peab olema vähemalt 12-tähemärgiline ning sisaldama nii suuri kui ka väikeseid tähti, tähemärke ning numbreid
-
 ##Kasutajatugi
 
 * Teenuste kaardistamise ja kirjeldamisega seotud materjalid leiad siit: https://github.com/MKM-ITAO/riigiteenused
