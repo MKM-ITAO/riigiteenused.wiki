@@ -41,27 +41,27 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
 Näitajad, mille kohta statistikat sisestada:
  -  [Osutamiste arv (kordades)](https://github.com/MKM-ITAO/riigiteenused/wiki/Osutamiste-arv)
  -  [Aasta rahulolu (%)](https://github.com/MKM-ITAO/riigiteenused/wiki/Rahulolu)
--  [Aasta halduskulu (€, asutuse palga- ja halduskulud, mis on seotud teenuse osutamisega. Täpne metoodika on väljatöötamisel)](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
--  [Otsene ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
--  [Kogu ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
-- Teenus kasutab konfidentsiaalseid andmeid - Linnutada, kui teenuse osutamiseks kasutatakse infot, mis ei ole avalik isikuandmete kaitse seaduse alusel.
-- Eeltingimused – millised tingimused peavad olema täidetud või millised teenused peavad olema tarbitud enne, kui antud teenust saab tarbida (nt peab olema juriidiline isik, peab olema mingi luba, läbitud koolitus/arstlik kontroll jne)
-- Seotud dokumendid – dokumendid, mis peavad kliendil olemas olema, et teenust tarbida (nt pass/ID kaart, mingisugune luba).
-- __Regulatsioon__ – kohustuslikud väljad. Antud väljadesse tuleb sisestada seadus/määrus/juhend vms, mis reguleerivad teenuse pakkumist  (pealkiri, URL ning tüüp). 
-- **Muudatust vajav (Asenda, Lihtsusta, Korrasta, Uuenda)** - kohustuslik väli. Teenus on aktiivne, kuid on teada, et teenus vajab ümbertegemist (hetkel ei pruugi teada olla, millal ümber tehakse). Teenuse kirjeldus on kliendile kuvatud, tema ei näe märget muudatust vajav.
-- **Hädaolukorra seadusega seotud teenus** - kohustuslik väli. Valida vastavalt teenusele. Vaikimisi on valitud "ei".
-- **Riigikaitse starateegiaga seotud teenus**- kohustuslik väli.  Valida vastavalt teenusele. Vaikimisi on valitud "ei".
-- RIHA viitenumber - RIHA viitenumber RIHAs registreeritud infosüsteemidele/ x-tee teenustele, mis otseselt toetavad teenuse osutamist.
-- Asutuse eesmärk - millist asutuse eesmärki aitab teenus saavutada. 
-- Meede, mida teenus aitab saavutada - millist meedet aitab teenus saavutada.
-- Tegevus - tegevus, mida teenus aitab saavutada (Rahandusministeeriumi strateegilise juhtimise mõistes).
-- __Teenuse seisund__ – kohustuslik väli. Kokku on kolm erinevat seisundit
+ -  [Aasta halduskulu (€, asutuse palga- ja halduskulud, mis on seotud teenuse osutamisega. Täpne metoodika on väljatöötamisel)](https://github.com/MKM-ITAO/riigiteenused/wiki/Maksumus)
+ -  [Otsene ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
+ -  [Kogu ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
+ - Teenus kasutab konfidentsiaalseid andmeid - Linnutada, kui teenuse osutamiseks kasutatakse infot, mis ei ole avalik isikuandmete kaitse seaduse alusel.
+ - Eeltingimused – millised tingimused peavad olema täidetud või millised teenused peavad olema tarbitud enne, kui antud teenust saab tarbida (nt peab olema juriidiline isik, peab olema mingi luba, läbitud koolitus/arstlik kontroll jne)
+ - Seotud dokumendid – dokumendid, mis peavad kliendil olemas olema, et teenust tarbida (nt pass/ID kaart, mingisugune luba).
+ - __Regulatsioon__ – kohustuslikud väljad. Antud väljadesse tuleb sisestada seadus/määrus/juhend vms, mis reguleerivad teenuse pakkumist  (pealkiri, URL ning tüüp). 
+ - **Muudatust vajav (Asenda, Lihtsusta, Korrasta, Uuenda)** - kohustuslik väli. Teenus on aktiivne, kuid on teada, et teenus vajab ümbertegemist (hetkel ei pruugi teada olla, millal ümber tehakse). Teenuse kirjeldus on kliendile kuvatud, tema ei näe märget muudatust vajav.
+ - **Hädaolukorra seadusega seotud teenus** - kohustuslik väli. Valida vastavalt teenusele. Vaikimisi on valitud "ei".
+ - **Riigikaitse starateegiaga seotud teenus**- kohustuslik väli.  Valida vastavalt teenusele. Vaikimisi on valitud "ei".
+ - RIHA viitenumber - RIHA viitenumber RIHAs registreeritud infosüsteemidele/ x-tee teenustele, mis otseselt toetavad teenuse osutamist.
+ - Asutuse eesmärk - millist asutuse eesmärki aitab teenus saavutada. 
+ - Meede, mida teenus aitab saavutada - millist meedet aitab teenus saavutada.
+ - Tegevus - tegevus, mida teenus aitab saavutada (Rahandusministeeriumi strateegilise juhtimise mõistes).
+ - __Teenuse seisund__ – kohustuslik väli. Kokku on kolm erinevat seisundit
           * Loomisel - teenus on loomisel (pole veel täielikult valmis), kuid teenuse kirjeldus on avalikustatud kasutajatele. 
           * Aktiivne - teenus on valmis ja kasutajale avalik. 
           * Arhiveeritud - teenus ei ole enam kasutusel ning selle kirjeldust kasutajale ei avalikustata. 
           
-- Teenuse lõppemise tähtaeg - antud kuupäeva saabumisel teenus pole enam avalik kasutajale. Teenus saab pärast kuupäeva seisundi “arhiveeritud”.
-- Lisainfo ja märkused – lisainfo ja märkused eeltingimuse, seotud dokumendid, regulatsiooni, seisundi  vms kohta.
+ - Teenuse lõppemise tähtaeg - antud kuupäeva saabumisel teenus pole enam avalik kasutajale. Teenus saab pärast kuupäeva seisundi “arhiveeritud”.
+ - Lisainfo ja märkused – lisainfo ja märkused eeltingimuse, seotud dokumendid, regulatsiooni, seisundi  vms kohta.
 
 Kirjeldatud teenuste avaldamine:
 
