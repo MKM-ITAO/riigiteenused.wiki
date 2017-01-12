@@ -4,11 +4,13 @@ Rakendusse sisselogimine käib kas ID-kaardi või mobiil-IDga.
 
 Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on kuvatud sisselogimise vorm. Pärast rakendusse sisse logimist on lehe päises kuvatud Drupali põhimenüü:
 
-![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/pilt1.png?raw=true)
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/men%C3%BC%C3%BC.png?raw=true)
 
 ##Teenuse loomine (teenuse sisutüüp)
 
-Uue teenuse loomiseks valida __„Lisa uus teenus“__, mis asub lehekülje päises.  
+Uue teenuse loomiseks valida __„+ Lisa sisu“__, mis asub lehekülje päises.  
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/lisasisu.png?raw=true)
 
 Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väljad koos seletustega:
 - __Allasutus__ - väärtuse valimine on kohustuslik juhul kui pole vaikimisi juba määratud. Teenus kuvatakse välja valitud allasutuse alt.
