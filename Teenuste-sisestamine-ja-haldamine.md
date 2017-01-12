@@ -72,9 +72,16 @@ Muu funktsionaalsus:
 
 Kirjeldatud teenuse salvestamine mustandina:
 
-Kui teenuse kirjeldus ei ole veel valmis ning soov on seda hiljem täiendada (teenust avaldamata), siis vajutada teenuskaardi lõpus "Salvesta mustandina" (Save as draft). Sel juhul toimetaja töölauale teenus ülevaatamiseks ei lähe, vaid jääb kirjeldaja vaatesse. 
+Kui teenuse kirjeldus ei ole veel valmis ning soov on seda hiljem täiendada (teenust avaldamata), siis vajutada teenuskaardi lõpus "Salvesta mustandina" (Save as draft). Sel juhul autor saab salvestada vahepealseid muudatusi senikaua kuni on kindel, et kõik vajalikud andmed on sisestatud. Toimetaja ei saa avalikustada teenust selles staatuses.
+Toimetaja töölauale teenus ülevaatamiseks ei lähe, vaid jääb kirjeldaja vaatesse. 
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/salvesta%20mustandina.png?raw=true)
+
+Mustandeid näeb lehel "Minu eelnõud": 
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/Mustandid.png?raw=true)
+
+Kui teenuse kirjeldus on valmis, siis tuleb teenuse kirjeldus saata ülevaatamisele, vajutades nuppu "Valmis ülevaatamiseks" (needs review).  
 
 Muu funktsionaalsus: 
 - Teenuse kirjelduse mustandi saab salvestada ka nii, et kohustuslikud väljad jäävad täitmata 
@@ -101,13 +108,15 @@ Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele ka
 
 ##Teenuste tõlkimine
 
-Ava kirjeldatud teenuskaart ning vajuta nupule "Tõlge".
+1. Ava kirjeldatud teenuse teenuskaart ning vajuta nupule "Tõlge": 
 
-![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/teenuste%20t%C3%B5lkimine.png?raw=true)
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/veel%20t%C3%B5lkimist.png?raw=true)
 
-Jõuad tõlkimise vahelehele, kus saab kas 1.lisada tõlke "Lisa" või 2. muuta juba olemasolevat tõlget "Muuda". 
+2. Jõuad tõlkimise vahelehele, kus saab kas:
+ * lisada tõlke "Lisa" nupule vajutades või 
+ * muuta juba olemasolevat tõlget vajutades nuppu "Muuda". 
 
-![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/teenuste%20t%C3%B5lkimine%20vol%202.png)
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/t%C3%B5lkimine.png?raw=true)
 
 ##Teenuste haldamine
 
