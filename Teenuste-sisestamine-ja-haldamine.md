@@ -72,7 +72,7 @@ Kirjeldatud teenuste avaldamine:
 Muu funktsionaalsus:
 - Kui mõni kohustuslikest väljadest on täitmata, siis kuvatakse kasutajale veateade (enne ei saa teenust saata ülevaatamisele, kui kohustuslikud väljad on täidetud).
 
-Kirjeldatud teenuse salvestamine mustandina:
+#Kirjeldatud teenuse salvestamine mustandina:
 
 Kui teenuse kirjeldus ei ole veel valmis ning soov on seda hiljem täiendada (teenust avaldamata), siis vajutada teenuskaardi lõpus "Salvesta mustandina" (Save as draft). Sel juhul autor saab salvestada vahepealseid muudatusi senikaua kuni on kindel, et kõik vajalikud andmed on sisestatud. Toimetaja ei saa avalikustada teenust selles staatuses.
 Toimetaja töölauale teenus ülevaatamiseks ei lähe, vaid jääb kirjeldaja vaatesse. 
