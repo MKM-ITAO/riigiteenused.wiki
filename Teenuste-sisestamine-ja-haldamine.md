@@ -68,7 +68,7 @@ Kirjeldatud teenuste avaldamine:
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/avaldamine.png?raw=true)
 
 Muu funktsionaalsus:
-- Kui mõni kohustuslikest väljadest on täitmata, siis kuvatakse kasutajale veateade (enne ei saa teenuse kirjeldust salvestada, kui kohutuslikud väljad on täidetud).
+- Kui mõni kohustuslikest väljadest on täitmata, siis kuvatakse kasutajale veateade (enne ei saa teenust saata ülevaatamisele, kui kohustuslikud väljad on täidetud).
 
 Kirjeldatud teenuse salvestamine mustandina:
 
@@ -81,7 +81,7 @@ Mustandeid näeb lehel "Minu eelnõud":
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/Mustandid.png?raw=true)
 
-Kui teenuse kirjeldus on valmis, siis tuleb teenuse kirjeldus saata ülevaatamisele, vajutades nuppu "Valmis ülevaatamiseks" (needs review).  
+Kui teenuse kirjeldus on valmis, siis tuleb teenuse kirjeldus saata ülevaatamisele, vajutades nuppu "Valmis ülevaatamiseks" (ready for moderation).  
 
 Muu funktsionaalsus: 
 - Teenuse kirjelduse mustandi saab salvestada ka nii, et kohustuslikud väljad jäävad täitmata 
@@ -108,11 +108,11 @@ Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele ka
 
 ##Teenuste tõlkimine
 
-1. Ava kirjeldatud teenuse teenuskaart ning vajuta nupule "Tõlge": 
+1.  Ava kirjeldatud teenuse teenuskaart ning vajuta nupule "Tõlge": 
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/veel%20t%C3%B5lkimist.png?raw=true)
 
-2. Jõuad tõlkimise vahelehele, kus saab kas:
+2.  Jõuad tõlkimise vahelehele, kus saab kas:
  * lisada tõlke "Lisa" nupule vajutades või 
  * muuta juba olemasolevat tõlget vajutades nuppu "Muuda". 
 
@@ -122,14 +122,15 @@ Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele ka
 
 Teenuseid on kõige mugavam hallata (otsida, muuta jne) Drupali “Sisu” leheküljel. Leiad selle Drupali põhimenüüst. 
 
-![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/pilt%203.png?raw=true)
-
 Antud leheküljel saad:
 - Alustada teenuse lisamist.
 - Alustada teenuse muutmist.
 - Kustutada sisu (sh. mitu erinevat teenust korraga).
 - Otsida teenuseid.
-Kuvatud on info teenuse staatuse, avaldaja ja avaldamise kuupäeva kohta.
+Kuvatud on info teenuse staatuse, avaldaja ja uuendamise kuupäeva kohta.
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/sisu%20men%C3%BC%C3%BC.png?raw=true)
+
 
 __Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki „haldusala teenused“ alt__ (kirjeldused on esialgsed ning võivad muutuda): https://www.mkm.ee/et/teenuste-otsing "https://www.mkm.ee/et/teenuste-otsing"
 
