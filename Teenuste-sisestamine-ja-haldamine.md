@@ -65,11 +65,19 @@ Näitajad, mille kohta statistikat sisestada:
 
 Kirjeldatud teenuste avaldamine:
 
-![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/pilt2.png?raw=true) 
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/avaldamine.png?raw=true)
 
 Muu funktsionaalsus:
 - Kui mõni kohustuslikest väljadest on täitmata, siis kuvatakse kasutajale veateade (enne ei saa teenuse kirjeldust salvestada, kui kohutuslikud väljad on täidetud).
 
+Kirjeldatud teenuse salvestamine mustandina:
+
+Kui teenuse kirjeldus ei ole veel valmis ning soov on seda hiljem täiendada (teenust avaldamata), siis vajutada teenuskaardi lõpus "Salvesta mustandina" (Save as draft). Sel juhul toimetaja töölauale teenus ülevaatamiseks ei lähe, vaid jääb kirjeldaja vaatesse. 
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/salvesta%20mustandina.png?raw=true)
+
+Muu funktsionaalsus: 
+- Teenuse kirjelduse mustandi saab salvestada ka nii, et kohustuslikud väljad jäävad täitmata 
 
 ##Teenuse kanal ja prioriteedid
 
