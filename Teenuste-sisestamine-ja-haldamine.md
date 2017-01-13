@@ -143,7 +143,7 @@ Kuvatud on info teenuse prefiksi ja tunnuse (moodustavad kokku teenuse ID-koodi)
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/sisu%20men%C3%BC%C3%BC.png?raw=true)
 
 
-__Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki „haldusala teenused“ alt__ (kirjeldused on esialgsed ning võivad muutuda): https://www.mkm.ee/et/teenuste-otsing "https://www.mkm.ee/et/teenuste-otsing"
+__Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki ["haldusala teenused"](https://www.mkm.ee/et/teenuste-otsing) alt (kirjeldused on esialgsed ning võivad muutuda).
 
 ##Kasutajatugi
 
