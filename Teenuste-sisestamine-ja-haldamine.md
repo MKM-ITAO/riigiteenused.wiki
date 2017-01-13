@@ -34,7 +34,9 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
 - Mõõtmismetoodika kirjeldus – kirjeldus teenuste mõõtmisel kasutatud meetoditest
 - __Mõõtmise aasta ja kanalid:__
  Ühele teenusele saab lisada statistikat erinevate aastate lõikes. Uue aasta lisamiseks vajuta nuppu “lisa uus”. Samuti on võimalik lisatud aastat eemaldada.
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/Lisa%20uus%20aasta.png?raw=true)
 Ühele teenusele saab lisada rohkem, kui ühe kanali. Uue kanali lisamiseks vajuta plokis „Mõõtmise aasta ja kanalid“ nuppu “lisa uus“. Samuti on võimalik lisatud kanalit eemaldada.
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/Lisa%20uus%20kanal.png?raw=true)
     + __Kanal__ – kohustuslik väli. Kanal, mille kaudu teenust osutatakse. 
     + __Viide teenusele__ – kohustuslik väli.  Antud välja tuleb sisestada teenuse veebi aadress/URL (keskkond, kus kasutaja saab teenust kasutada või siis teenuse kohta lisainformatsiooni lugeda). 
     - __Makse__ – kohustuslik väli. Näitab ära, kas teenuse kanal on tasuta, tuleb tasuda teenustasu või riigilõivu. 
