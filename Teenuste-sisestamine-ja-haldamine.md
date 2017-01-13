@@ -59,10 +59,10 @@ Näitajad, mille kohta statistikat sisestada:
 - Asutuse eesmärk - millist asutuse eesmärki aitab teenus saavutada. 
 - Meede, mida teenus aitab saavutada - millist meedet aitab teenus saavutada.
 - Tegevus - tegevus, mida teenus aitab saavutada (Rahandusministeeriumi strateegilise juhtimise mõistes).
-- __Teenuse seisund__ – kohustuslik väli. Kokku on kolm erinevat seisundit
-          * Loomisel - teenus on loomisel (pole veel täielikult valmis), kuid teenuse kirjeldus on avalikustatud kasutajatele. 
-          * Aktiivne - teenus on valmis ja kasutajale avalik. 
-          * Arhiveeritud - teenus ei ole enam kasutusel ning selle kirjeldust kasutajale ei avalikustata. 
++ __Teenuse seisund__ – kohustuslik väli. Kokku on kolm erinevat seisundit
+-  Loomisel - teenus on loomisel (pole veel täielikult valmis), kuid teenuse kirjeldus on avalikustatud kasutajatele. 
+-  Aktiivne - teenus on valmis ja kasutajale avalik. 
+-  Arhiveeritud - teenus ei ole enam kasutusel ning selle kirjeldust kasutajale ei avalikustata. 
           
 - Teenuse lõppemise tähtaeg - antud kuupäeva saabumisel teenus pole enam avalik kasutajale. Teenus saab pärast kuupäeva seisundi “arhiveeritud”.
 - Lisainfo ja märkused – lisainfo ja märkused eeltingimuse, seotud dokumendid, regulatsiooni, seisundi  vms kohta.
@@ -76,7 +76,7 @@ Muu funktsionaalsus:
 
 ### Kirjeldatud teenuse salvestamine mustandina:
 
-Kui teenuse kirjeldus ei ole veel valmis ning soov on seda hiljem täiendada (teenust avaldamata), siis vajutada teenuskaardi lõpus "Salvesta mustandina" (Save as draft). Sel juhul autor saab salvestada vahepealseid muudatusi senikaua kuni on kindel, et kõik vajalikud andmed on sisestatud. Toimetaja ei saa avalikustada teenust selles staatuses.
+Kui teenuse kirjeldus ei ole veel valmis ning soov on seda hiljem täiendada (teenust avaldamata), siis vajutada teenuskaardi lõpus "Salvesta mustandina" . Sel juhul autor saab salvestada vahepealseid muudatusi senikaua kuni on kindel, et kõik vajalikud andmed on sisestatud. Toimetaja ei saa avalikustada teenust selles staatuses.
 Toimetaja töölauale teenus ülevaatamiseks ei lähe, vaid jääb kirjeldaja vaatesse. 
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/salvesta%20mustandina.png?raw=true)
