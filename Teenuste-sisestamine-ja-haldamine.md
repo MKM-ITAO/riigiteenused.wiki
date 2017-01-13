@@ -60,9 +60,9 @@ Näitajad, mille kohta statistikat sisestada:
 - Meede, mida teenus aitab saavutada - millist meedet aitab teenus saavutada.
 - Tegevus - tegevus, mida teenus aitab saavutada (Rahandusministeeriumi strateegilise juhtimise mõistes).
 + __Teenuse seisund__ – kohustuslik väli. Kokku on kolm erinevat seisundit
--  Loomisel - teenus on loomisel (pole veel täielikult valmis), kuid teenuse kirjeldus on avalikustatud kasutajatele. 
--  Aktiivne - teenus on valmis ja kasutajale avalik. 
--  Arhiveeritud - teenus ei ole enam kasutusel ning selle kirjeldust kasutajale ei avalikustata. 
+   -  Loomisel - teenus on loomisel (pole veel täielikult valmis), kuid teenuse kirjeldus on avalikustatud kasutajatele. 
+   -  Aktiivne - teenus on valmis ja kasutajale avalik. 
+   -  Arhiveeritud - teenus ei ole enam kasutusel ning selle kirjeldust kasutajale ei avalikustata. 
           
 - Teenuse lõppemise tähtaeg - antud kuupäeva saabumisel teenus pole enam avalik kasutajale. Teenus saab pärast kuupäeva seisundi “arhiveeritud”.
 - Lisainfo ja märkused – lisainfo ja märkused eeltingimuse, seotud dokumendid, regulatsiooni, seisundi  vms kohta.
