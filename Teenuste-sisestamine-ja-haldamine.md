@@ -138,7 +138,7 @@ Antud leheküljel saad:
 - Alustada teenuse muutmist.
 - Kustutada sisu (sh. mitu erinevat teenust korraga).
 - Otsida teenuseid.
-Kuvatud on info teenuse staatuse, avaldaja ja uuendamise kuupäeva kohta.
+Kuvatud on info teenuse prefiksi ja tunnuse (moodustavad kokku teenuse ID-koodi), nime, staatuse, autori ja uuendamise kuupäeva kohta.
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/sisu%20men%C3%BC%C3%BC.png?raw=true)
 
