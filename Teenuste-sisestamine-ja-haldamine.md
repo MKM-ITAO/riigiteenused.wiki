@@ -142,8 +142,41 @@ Kuvatud on info teenuse prefiksi ja tunnuse (moodustavad kokku teenuse ID-koodi)
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/sisu%20men%C3%BC%C3%BC.png?raw=true)
 
+### Teenuste eksport:
 
-__Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki ["haldusala teenused"](https://www.mkm.ee/et/teenuste-otsing) alt (kirjeldused on esialgsed ning võivad muutuda).
+Teenuste nimekirja saab eksportida .csv ja .xlsx formaadis.
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/eksport.png?raw=true)
+
+### Teenuste import:
+
+Teenuste importimiseks vali menüüst "teenuste import".
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/import%201.png?raw=true)
+
+Vali üleslaaditav fail ning seejärel vajuta nuppu "Saada". 
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/import%202.png?raw=true)
+
+Importimisel tehakse automaatkontrollid ning süsteem annab peale importimist teate, kas mõnes andmeväljas oli viga või mitte (vale väärtus, väärtus puudu vms). Kui vigu ei ole, vajuta "Jätka importi". 
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/import%203.png?raw=true)
+
+Toimub andmete töötlemine. 
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/import%204.png?raw=true)
+
+Kui andmete töötlemine lõpeb, suunatakse kasutaja tagasi "Sisu" lehele, kus teenustele, mida uuendati ilmub juurde märge "uuendatud" (see kaob pärast teenuskaardi avamist).  
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/import%205.png?raw=true)
+
+Juhul, kui andmete üleslaadimisel on mõnes andmeväljas viga, annab süsteem veateate. Sel juhul tuleks teha parandused üleslaaditavad failis ning seejärel see uuesti importida. 
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/Import%206.png?raw=true)
+
+
+Kirjeldatud teenuste avaldamine:
+Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki ["haldusala teenused"](https://www.mkm.ee/et/teenuste-otsing) alt (kirjeldused on esialgsed ning võivad muutuda).
 
 ##Kasutajatugi
 
