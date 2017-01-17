@@ -174,7 +174,6 @@ Juhul, kui andmete üleslaadimisel on mõnes andmeväljas viga, annab süsteem v
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/Import%206.png?raw=true)
 
-
 Kirjeldatud teenuste avaldamine:
 Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki ["haldusala teenused"](https://www.mkm.ee/et/teenuste-otsing) alt (kirjeldused on esialgsed ning võivad muutuda).
 
