@@ -57,8 +57,8 @@ Näitajad, mille kohta statistikat sisestada:
 - **Riigikaitse starateegiaga seotud teenus**- kohustuslik väli.  Valida vastavalt teenusele. Vaikimisi on valitud "ei".
 - RIHA viitenumber - RIHA viitenumber RIHAs registreeritud infosüsteemidele/ x-tee teenustele, mis otseselt toetavad teenuse osutamist.
 - Asutuse eesmärk - millist asutuse eesmärki aitab teenus saavutada. 
-- Meede, mida teenus aitab saavutada - millist meedet aitab teenus saavutada.
-- Tegevus - tegevus, mida teenus aitab saavutada (Rahandusministeeriumi strateegilise juhtimise mõistes).
+- Meede, millega teenus on seotud - Rahandusministeeriumi strateegilise planeerimise mõistes 3. planeerimistasand. Meede on alavaldkonnast lähtuv planeerimistasand, mis on üldjuhul valitsemisalapõhine ja ühe alaeesmärgi saavutamisele suunatud omavahel seotud tegevuste kogum, millel on mõõdetav eesmärk (viide: https://sites.google.com/site/eelarvejuhend/eelarveklassifikaatori-juhend1/andmeobjekt).
+- Tegevus, millega teenus on seotud -  Rahandusministeeriumi strateegilise planeerimise mõistes 4. planeerimistasand.Tegevus on meetmest lähtuv planeerimistasand ehk meetme elluviimisele suunatud toiming, mille mõõdetav väljund on teenus või kaup. Tegevusel on järgmised omadused: loogiline seos teiste tegevuste või projektiga, sisendite tarbimine, seonduvad kulud, sisendi andmine avaliku teenuse osutamisse. Tegevus on valitsemisala põhine(viide: https://sites.google.com/site/eelarvejuhend/eelarveklassifikaatori-juhend1/andmeobjekt)
 + __Teenuse seisund__ – kohustuslik väli. Kokku on kolm erinevat seisundit
    -  Loomisel - teenus on loomisel (pole veel täielikult valmis), kuid teenuse kirjeldus on avalikustatud kasutajatele. 
    -  Aktiivne - teenus on valmis ja kasutajale avalik. 
