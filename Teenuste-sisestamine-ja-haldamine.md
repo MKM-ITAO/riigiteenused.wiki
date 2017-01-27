@@ -17,7 +17,7 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
 - Allasutuse registrikood - väärtus on vaikimisi määratud
 - Osakond / Üksus – teenuse osutaja osakond
 - Lisainfo ja märkused teenuse osutaja kohta  – täiendav info teenuse osutaja kohta
-- __Teenuse pealkiri__ - kohustuslik väli. Maksimum tähemärkide arv on 120 tähemärki. Teenuse nimi kuvatakse kasutajale välja statistika ja otsingu vaadetes. Teenuse nime sõnastamisel panna rõhku kliendivaatele: „mida klient peab/saab teha?“. Vältida ametniku vaadet teenustele: andmine, väljastamine, menetlemine, rakendamine, korraldamine läbivaatamine vms. 
+- __Teenuse pealkiri__ - kohustuslik väli. Maksimum tähemärkide arv on 220 tähemärki. Teenuse nimi kuvatakse kasutajale välja statistika ja otsingu vaadetes. Teenuse nime sõnastamisel panna rõhku kliendivaatele: „mida klient peab/saab teha?“. Vältida ametniku vaadet teenustele: andmine, väljastamine, menetlemine, rakendamine, korraldamine läbivaatamine vms. 
 - Sündmus –  elu –või ärisündmus, millega teenus on seotud (nt. lapse sünd, ettevõtte asutamine). Lisada juhul, kui asutus on määratlenud elu- või ärisündmused inimeste elus. 
 - __Teenuse prefix__ - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
 - __Tunnus__  - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
@@ -49,7 +49,7 @@ Näitajad, mille kohta statistikat sisestada:
  -  [Otsene ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
  -  [Kogu ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
 - Teenus kasutab konfidentsiaalseid andmeid - Linnutada, kui teenuse osutamiseks kasutatakse infot, mis ei ole avalik isikuandmete kaitse seaduse alusel.
-- Eeltingimused – millised tingimused peavad olema täidetud või millised teenused peavad olema tarbitud enne, kui antud teenust saab tarbida (nt peab olema juriidiline isik, peab olema mingi luba, läbitud koolitus/arstlik kontroll jne)
+- Eeltingimused – millised teenused peavad olema tarbitud enne, kui antud teenust saab tarbida 
 - Seotud dokumendid – dokumendid, mis peavad kliendil olemas olema, et teenust tarbida (nt pass/ID kaart, mingisugune luba).
 - __Regulatsioon__ – kohustuslikud väljad. Antud väljadesse tuleb sisestada seadus/määrus/juhend vms, mis reguleerivad teenuse pakkumist  (pealkiri, URL ning tüüp). 
 - **Muudatust vajav (Asenda, Lihtsusta, Korrasta, Uuenda)** - kohustuslik väli. Teenus on aktiivne, kuid on teada, et teenus vajab ümbertegemist (hetkel ei pruugi teada olla, millal ümber tehakse). Teenuse kirjeldus on kliendile kuvatud, tema ei näe märget muudatust vajav.
