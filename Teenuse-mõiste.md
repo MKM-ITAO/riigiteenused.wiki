@@ -6,8 +6,8 @@ Otsese avaliku teenuse mõiste sisustamisel oleme lähtunud "Avalike teenuste ko
 
 Lisaks on oluline kontakt kliendiga: teenus peaks üldjuhul sisaldama mingit tegevust, mida klient saab/peab tegema või temaga tehakse. Klassikaliseks näiteks on loa taotlemine. Seega teenuse tunnused on:
 
-      - __kontakt kliendiga__, teenuse osutamise käigus peab toimuma kontakt kliendi ja asutuse vahel (füüsilise või e-kanali kaudu). Abstraktne teenus (nt riigijulgeolek) on pigem ehtne avalik teenus (hüvis)
-      - __tegevus__, mida klient teeb (esitab, taotleb). soovitatav on mitte kasutada asutuse tegevus (nt menetleb, korraldab). Hea näide otsese avaliku teenuse kohta: Volitatud laboratooriumina tegutsemiseks volituse taotlemine.
+    - __kontakt kliendiga__, teenuse osutamise käigus peab toimuma kontakt kliendi ja asutuse vahel (füüsilise või e-kanali kaudu). Abstraktne teenus (nt riigijulgeolek) on pigem ehtne avalik teenus (hüvis)
+    - __tegevus__, mida klient teeb (esitab, taotleb). soovitatav on mitte kasutada asutuse tegevus (nt menetleb, korraldab). Hea näide otsese avaliku teenuse kohta: Volitatud laboratooriumina tegutsemiseks volituse taotlemine.
 
 Üks võimalik lähenemine teenusele on toodud [siin](https://github.com/MKM-ITAO/riigiteenused/blob/master/Koosolekute%20materjalid/Sisestajate%20koolitused/E-teenuste%20kaardistamine_Seletuskiri.pdf "https://github.com/MKM-ITAO/riigiteenused/blob/master/Koosolekute%20materjalid/Sisestajate%20koolitused/E-teenuste%20kaardistamine_Seletuskiri.pdf") ja [siin](https://github.com/MKM-ITAO/riigiteenused/blob/master/Koosolekute%20materjalid/Sisestajate%20koolitused/LISA%201%20%20(E)-teenuste%20kirjeldamise%20t%C3%BC%C3%BCpskeem%20ministeeriumitele%20ja%20allasutustele.pdf "https://github.com/MKM-ITAO/riigiteenused/blob/master/Koosolekute%20materjalid/Sisestajate%20koolitused/LISA%201%20%20(E)-teenuste%20kirjeldamise%20t%C3%BC%C3%BCpskeem%20ministeeriumitele%20ja%20allasutustele.pdf"). Lähenemise aluseks on tüüpiline avaliku sektori ülesannete jaotus: 
 
