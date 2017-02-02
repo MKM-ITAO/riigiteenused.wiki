@@ -5,6 +5,7 @@ Esiteks tuleb öelda, et teenuse definitsiooni, mis kataks 100% teenuseid, pole 
 Otsese avaliku teenuse mõiste sisustamisel oleme lähtunud "Avalike teenuste korraldamise rohelises raamatus" toodud mõistest: __teenus, mida riik või kohalik omavalitsus või avalikku ülesannet täitev eraõiguslik isik pakub isikule, sh ettevõtjale, isiku algatusel (sh võimalikul algatusel) tema seadusest tulenevate kohustuste täitmiseks või õiguste kasutamise võimaldamiseks__. Teenus peab looma kliendile väärtust (NB! klient ei pea alati olema see, kes otseselt teenust tarbib, näiteks korrarikkuja minemaviimisel saavad väärtust kõrvalseisjad). Kui teenus kliendile väärtust ei loo, tuleb teenus kinni panna.
 
 Lisaks on oluline kontakt kliendiga: teenus peaks üldjuhul sisaldama mingit tegevust, mida klient saab/peab tegema või temaga tehakse. Klassikaliseks näiteks on loa taotlemine. Seega teenuse tunnused on:
+
       - __kontakt kliendiga__, teenuse osutamise käigus peab toimuma kontakt kliendi ja asutuse vahel (füüsilise või e-kanali kaudu). Abstraktne teenus (nt riigijulgeolek) on pigem ehtne avalik teenus (hüvis)
       - __tegevus__, mida klient teeb (esitab, taotleb). soovitatav on mitte kasutada asutuse tegevus (nt menetleb, korraldab). Hea näide otsese avaliku teenuse kohta: Volitatud laboratooriumina tegutsemiseks volituse taotlemine.
 
