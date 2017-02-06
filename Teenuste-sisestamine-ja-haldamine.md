@@ -6,7 +6,7 @@ Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/men%C3%BC%C3%BC.png?raw=true)
 
-Kui Sul puuduvad õigused kataloogi sissepääsemiseks, võta ühendust oma [valitsemisala koordinaatoriga.](https://github.com/MKM-ITAO/riigiteenused/blob/master/Vastutajad/Ministeeriumide%20peakoordinaatorid.md).
+Kui Sul puuduvad õigused kataloogi sissepääsemiseks, võta ühendust oma [valitsemisala koordinaatoriga.](https://github.com/MKM-ITAO/riigiteenused/blob/master/Vastutajad/Ministeeriumide%20peakoordinaatorid.md)
 
 ##Teenuse loomine (teenuse sisutüüp)
 
