@@ -149,6 +149,7 @@ Teenuste nimekirja saab eksportida .csv ja .xlsx formaadis.
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/eksport.png?raw=true)
 
 Allalaaditud faili avades peaks silmas pidama, et kui teenusel on mitu kanalit, siis iga kanali osas tekib eraldi rida. 
+
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/excel5.png?raw=true)
 
 Importimisel jooksevad andmed erinevatelt ridadelt kokku ühte teenusesse.
