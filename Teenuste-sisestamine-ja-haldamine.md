@@ -188,9 +188,20 @@ Juhul, kui andmete üleslaadimisel on mõnes andmeväljas viga, annab süsteem v
 Kirjeldatud teenuste avaldamine:
 Näidetega kirjeldatud teenustest on võimalik tutvuda MKMi kodulehel, saki ["haldusala teenused"](https://www.mkm.ee/et/teenuste-otsing) alt (kirjeldused on esialgsed ning võivad muutuda).
 
+### Versioneerimine:
+
+Teenuse versioonide nägemiseks ava teenuskaart ning vajuta nupule modereeri.
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/versioneerimine1.png)
+
+Avaneb leht, kus on võimalik näha teenuse erinevaid versioone. Rohelisega on näidatud avaldatud versioon. Varasema versiooni vaatamiseks vajuta "Kuva", varasema versiooni avaldamiseks vajuta "Lähtesta". 
+
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/versioneerimine2.png?raw=true)
+
 ##Kasutajatugi
 
 * Teenuste kaardistamise ja kirjeldamisega seotud materjalid leiad siit: https://github.com/MKM-ITAO/riigiteenused
+* Videojuhendid: http://mkm-itao.github.io/itao/tkta
 * Probleemid ja ettepanekud saab lisada siia: https://github.com/MKM-ITAO/riigiteenused/issues või kirjutades aadressil riigiteenused@mkm.ee
 * Korduma kippuvad küsimused leiad siit: https://mkm.ee/et/itao-kkk
 * Kataloogi masinloetav vaade (JSON formaadis): https://www.riigiteenused.ee/api/et/all
