@@ -1,4 +1,4 @@
-##Sisselogimine
+## Sisselogimine
 
 Rakendusse sisselogimine käib kas ID-kaardi või mobiil-IDga.
 
@@ -8,7 +8,7 @@ Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on
 
 Kui Sul puuduvad õigused kataloogi sissepääsemiseks, võta ühendust oma [valitsemisala koordinaatoriga.](https://github.com/MKM-ITAO/riigiteenused/blob/master/Vastutajad/Ministeeriumide%20peakoordinaatorid.md)
 
-##Teenuse loomine (teenuse sisutüüp)
+## Teenuse loomine (teenuse sisutüüp)
 
 Uue teenuse loomiseks valida __„+ Lisa sisu“__, mis asub lehekülje päises.  
 
@@ -97,7 +97,7 @@ Kui teenuse kirjeldus on valmis, siis tuleb teenuse kirjeldus saata ülevaatamis
 Muu funktsionaalsus: 
 - Teenuse kirjelduse mustandi saab salvestada ka nii, et kohustuslikud väljad jäävad täitmata 
 
-##Teenuse kanal ja prioriteedid
+## Teenuse kanal ja prioriteedid
 
 Teenuste kanalite tüübid ja prioriteedid on järgmised:
 
@@ -117,7 +117,7 @@ Teenuste kanalite tüübid ja prioriteedid on järgmised:
 
 Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele kasutaja suunatakse ja millist teenuse kanali tüüpi kuvatakse välja otsingutulemustes. Näiteks - kui teenusel on nii e-iseteenindus kui ka eesti.ee lehekülg, siis suunatakse kasutaja e-iseteenindusse, sest antud kanal on kõrgema prioriteediga.
 
-##Teenuste tõlkimine
+## Teenuste tõlkimine
 
 1.)Ava kirjeldatud teenuse teenuskaart ning vajuta nupule "Tõlge": 
 
@@ -198,7 +198,7 @@ Avaneb leht, kus on võimalik näha teenuse erinevaid versioone. Rohelisega on n
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/versioneerimine2.png?raw=true)
 
-##Kasutajatugi
+## Kasutajatugi
 
 * Teenuste kaardistamise ja kirjeldamisega seotud materjalid leiad siit: https://github.com/MKM-ITAO/riigiteenused
 * Videojuhendid: http://mkm-itao.github.io/itao/tkta
