@@ -1,4 +1,4 @@
-##Otsese avaliku teenuse mõiste
+## Otsese avaliku teenuse mõiste
 
 Esiteks tuleb öelda, et teenuse definitsiooni, mis kataks 100% teenuseid, pole meie veel suutnud luua. Küll aga oskame anda definitsiooni ja kirjelduse, mis katab umbes 80% juhtumeid. Aja jooksul ja erandite ilmumisel saame muuta definitsiooni täpsemaks.
 
