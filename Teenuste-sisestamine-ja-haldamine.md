@@ -131,7 +131,7 @@ Kui teenusel on mitu kanalit, siis mõjutab prioriteet, millise kanali lehele ka
 
 Uue tõlke lisamisel kopeeritakse automaatselt andmed teenuse originaalsest keelest (tavaliselt on selleks eesti keel) ning need tuleb siis tõlkida vastavasse keelde. Automaatselt tõlgitud on klassifikaatorid. 
 
-##Teenuste haldamine
+## Teenuste haldamine
 
 Teenuseid on kõige mugavam hallata (otsida, muuta jne) Drupali “Sisu” leheküljel. Leiad selle Drupali põhimenüüst. 
 
