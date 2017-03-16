@@ -1,4 +1,4 @@
-#Sissejuhatus
+# Sissejuhatus
 
 Siin on ja täiendatakse infot riigiteenuste kaardistamise, mõõtmise jms. kohta. Riigiteenuste kaardistamise eesmärgiks on __luua ühtne loetelu teenustest, mida avalik sektor osutab lõpptarbijatele__ (sh. teistele avaliku sektori asutustele). Teenuse all peame silmas konkreetseid tegevusi/tegevuste kogumikke, mida klient saab teha/peab tegema/temaga tehakse oma õiguste realiseerimiseks või kohustuste täitmiseks. Oluline on kontakt kliendiga (näiteks mingi loa taotlemine). Üldistatult peaks riigiteenuste kataloog olema "menüü", mida riik pakub elanikele (ja ka välismaal elavatele isikutele).
 
