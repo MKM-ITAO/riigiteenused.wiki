@@ -70,9 +70,9 @@ Näitajad, mille kohta statistikat sisestada:
 - Lisainfo ja märkused – lisainfo ja märkused eeltingimuse, seotud dokumendid, regulatsiooni, seisundi  vms kohta.
 
 ### Kirjeldatud teenuste avaldamine:
-Kui kõik kohustuslikud väljad teenuskaardil on täidetud ning soov on teenus avaldada, siis vajuta nuppu "Ready for moderation".
+Kui kõik kohustuslikud väljad teenuskaardil on täidetud ning soov on teenus avaldada, siis vajuta nuppu "Valmis ülevaatamiseks".
 
-![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/ready%20for%20moderation.png?raw=true)
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/valmis%20%C3%BClevaatamiseks.png)
 
 Sel juhul läheb teenuse kirjeldus toimetajale ülevaatamiseks (toimetaja saab teate, et lisatud on uus teenuse kirjeldus). Kui toimetaja on teenuse üle vaadanud, avaldab ta teenuse kirjelduse ning kõige varem järgmine päev ilmub teenuse kirjeldus [avalikku vaatesse.](https://www.mkm.ee/et/teenuste-otsing)
 
