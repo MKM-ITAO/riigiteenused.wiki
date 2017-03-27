@@ -54,7 +54,7 @@ Näitajad, mille kohta statistikat sisestada:
 - Eeltingimused – millised teenused peavad olema tarbitud enne, kui antud teenust saab tarbida 
 - Seotud dokumendid – dokumendid, mis peavad kliendil olemas olema, et teenust tarbida (nt pass/ID kaart, mingisugune luba).
 - __Regulatsioon__ – kohustuslikud väljad. Antud väljadesse tuleb sisestada seadus/määrus/juhend vms, mis reguleerivad teenuse pakkumist  (pealkiri, URL ning tüüp). 
-- **Muudatust vajav (Asenda, Lihtsusta, Korrasta, Uuenda)** - kohustuslik väli. Teenus on aktiivne, kuid on teada, et teenus vajab ümbertegemist (hetkel ei pruugi teada olla, millal ümber tehakse). Teenuse kirjeldus on kliendile kuvatud, tema ei näe märget muudatust vajav.
+- **Muudatust vajav (Asenda, Lihtsusta, Korrasta, Uuenda)** - kohustuslik väli. Valida vastavalt teenusele. Vaikimisi on valitud "ei". "Jah" - teenus on aktiivne, kuid on teada, et teenus vajab ümbertegemist (hetkel ei pruugi teada olla, millal ümber tehakse). Teenuse kirjeldus on kliendile kuvatud, tema ei näe märget muudatust vajav.
 - **Hädaolukorra seadusega seotud teenus** - kohustuslik väli. Valida vastavalt teenusele. Vaikimisi on valitud "ei".
 - **Riigikaitse starateegiaga seotud teenus**- kohustuslik väli.  Valida vastavalt teenusele. Vaikimisi on valitud "ei".
 - RIHA viitenumber - RIHA viitenumber RIHAs registreeritud infosüsteemidele/ x-tee teenustele, mis otseselt toetavad teenuse osutamist.
