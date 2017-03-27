@@ -92,7 +92,7 @@ Mustandeid näeb lehel "Minu eelnõud":
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/Mustandid.png?raw=true)
 
-Kui teenuse kirjeldus on valmis, siis tuleb teenuse kirjeldus saata ülevaatamisele, vajutades nuppu "Ready for moderation".  
+Kui teenuse kirjeldus on valmis, siis tuleb teenuse kirjeldus saata ülevaatamisele, vajutades nuppu "Valmis ülevaatamiseks".  
 
 Muu funktsionaalsus: 
 - Teenuse kirjelduse mustandi saab salvestada ka nii, et kohustuslikud väljad jäävad täitmata 
