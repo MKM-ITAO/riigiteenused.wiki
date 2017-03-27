@@ -1,6 +1,6 @@
 ## Sisselogimine
 
-Rakendusse sisselogimine käib kas ID-kaardi või mobiil-IDga.
+Rakendusse sisselogimine käib ID-kaardiga.
 
 Rakendusse sisse logimiseks mine URLile http://www.riigiteenused.ee/user, kus on kuvatud sisselogimise vorm. Pärast rakendusse sisse logimist on lehe päises kuvatud Drupali põhimenüü:
 
