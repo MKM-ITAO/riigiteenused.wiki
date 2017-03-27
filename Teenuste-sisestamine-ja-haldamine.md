@@ -31,7 +31,7 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
 - Nimi – teenuse omaniku nimi
 - Ametinimetus – teenuse omaniku ametinimetus
 - Telefon – teenuse omaniku telefon
-- E-psot – teenuse omaniku e-mail
+- E-post – teenuse omaniku e-mail
 - Lisainfo ja märkused teenuse vastutaja / omaniku kohta – täiendav info teenuse omaniku kohta
 - Mõõtmismetoodika kirjeldus – kirjeldus teenuste mõõtmisel kasutatud meetoditest
 - __Mõõtmise aasta ja kanalid:__
