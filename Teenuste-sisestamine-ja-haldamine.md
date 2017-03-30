@@ -13,7 +13,7 @@ Kui Sul puuduvad õigused kataloogi sissepääsemiseks, võta ühendust oma [val
 Uue teenuse loomiseks on kaks võimalust:
 * valida põhimenüüst "Sisu" ning seejärel valida __„+ Lisa sisu“__, mis asub lehekülje päises.  
 * valida avalehel "Lisa uus teenus" lehekülje päises
-![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/lisa%20uus%20teenus.png?raw=true)
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/lisa%20uus%20teenus%202.png?raw=true)
 
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/lisasisu.png?raw=true)
 
