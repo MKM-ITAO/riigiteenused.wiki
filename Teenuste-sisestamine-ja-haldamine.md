@@ -18,11 +18,12 @@ Uue teenuse loomiseks on kaks võimalust:
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/lisasisu.png?raw=true)
 
 Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väljad koos seletustega:
+- __Haldusala__ - kohustuslik väli, mis on vaikimisi juba määratud. 
 - __Allasutus__ - väärtuse valimine on kohustuslik juhul kui pole vaikimisi juba määratud. Teenus kuvatakse välja valitud allasutuse alt.
 - Allasutuse registrikood - väärtus on vaikimisi määratud
 - Osakond / Üksus – teenuse osutaja osakond
 - Lisainfo ja märkused teenuse osutaja kohta  – täiendav info teenuse osutaja kohta
-- __Teenuse pealkiri__ - kohustuslik väli. Maksimum tähemärkide arv on 220 tähemärki. Teenuse nimi kuvatakse kasutajale välja statistika ja otsingu vaadetes. Teenuse nime sõnastamisel panna rõhku kliendivaatele: „mida klient peab/saab teha?“. Vältida ametniku vaadet teenustele: andmine, väljastamine, menetlemine, rakendamine, korraldamine läbivaatamine vms. 
+- __Teenuse pealkiri__ - kohustuslik väli. Maksimum tähemärkide arv on 220 tähemärki. Teenuse nimi kuvatakse kasutajale välja statistika ja otsingu vaadetes. Teenuse nime sõnastamisel panna rõhku kliendivaatele: „mida klient peab/saab teha?“. Vältida ametniku vaadet teenustele: menetlemine, rakendamine, korraldamine, läbivaatamine vms. 
 - Sündmus –  elu –või ärisündmus, millega teenus on seotud (nt. lapse sünd, ettevõtte asutamine). Lisada juhul, kui asutus on määratlenud elu- või ärisündmused inimeste elus. 
 - __Teenuse prefix__ - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
 - __Tunnus__  - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
@@ -43,7 +44,7 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
 Ühele teenusele saab lisada rohkem, kui ühe kanali. Uue kanali lisamiseks vajuta plokis „Mõõtmise aasta ja kanalid“ nuppu “lisa uus“. Samuti on võimalik lisatud kanalit eemaldada.
 ![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/Lisa%20uus%20kanal.png?raw=true)
     + __Kanal__ – kohustuslik väli. Kanal, mille kaudu teenust osutatakse. 
-    + __Viide teenusele__ – kohustuslik väli.  Antud välja tuleb sisestada teenuse veebi aadress/URL (keskkond, kus kasutaja saab teenust kasutada või siis teenuse kohta lisainformatsiooni lugeda). 
+    + __Viide teenusele__ – kohustuslik väli.  Antud välja tuleb sisestada teenuse veebiaadress/URL (keskkond, kus kasutaja saab teenust kasutada või siis teenuse kohta lisainformatsiooni lugeda). 
     - __Makse__ – kohustuslik väli. Näitab ära, kas teenuse kanal on tasuta, tuleb tasuda teenustasu või riigilõivu. 
 
 + Kui teenuse kanali kohta kogutakse alljärgnevat statistikat, siis sisestada näitaja kohta arvväärtus (mittenumbrilisi väärtusi sisestades ilmub salvestamisel veateade). Statistikat kogutakse konkreetse mõõtmise aasta kohta tervikuna. Statistika sisestamisel on kohustuslik määrata ka aasta, mille kohta statistika käib. 
@@ -55,8 +56,9 @@ Näitajad, mille kohta statistikat sisestada:
  -  [Kogu ajakulu klientidele (h)](https://github.com/MKM-ITAO/riigiteenused/wiki/Kliendi-ajakulu)
 - Teenus kasutab konfidentsiaalseid andmeid - Linnutada, kui teenuse osutamiseks kasutatakse infot, mis ei ole avalik isikuandmete kaitse seaduse alusel.
 - Eeltingimused – millised teenused peavad olema tarbitud enne, kui antud teenust saab tarbida 
-- Seotud dokumendid – dokumendid, mis peavad kliendil olemas olema, et teenust tarbida (nt pass/ID kaart, mingisugune luba).
-- __Regulatsioon__ – kohustuslikud väljad. Antud väljadesse tuleb sisestada seadus/määrus/juhend vms, mis reguleerivad teenuse pakkumist  (pealkiri, URL ning tüüp). 
+- Seotud dokumendid – dokumendid, mis peavad kliendil olemas olema, et teenust tarbida (nt pass/ID kaart, mingisugune luba vms).
+- __Regulatsioon__ – kohustuslik väli. Antud välja tuleb sisestada seadus/määrus/juhend vms, mis reguleerib teenuse pakkumist  (pealkiri, URL ning tüüp). Teenust võib reguleerida ka mitu õigusakti. Selleks vajutada "Lisa uus"
+![](https://github.com/MKM-ITAO/riigiteenused/blob/master/Muud%20materjalid/Pildid/lisa%20uus%20regulatsioon.png?raw=true)
 - **Muudatust vajav (Asenda, Lihtsusta, Korrasta, Uuenda)** - kohustuslik väli. Valida vastavalt teenusele. Vaikimisi on valitud "ei". "Jah" - teenus on aktiivne, kuid on teada, et teenus vajab ümbertegemist (hetkel ei pruugi teada olla, millal ümber tehakse). Teenuse kirjeldus on kliendile kuvatud, tema ei näe märget muudatust vajav.
 - **Hädaolukorra seadusega seotud teenus** - kohustuslik väli. Valida vastavalt teenusele. Vaikimisi on valitud "ei".
 - **Riigikaitse starateegiaga seotud teenus**- kohustuslik väli.  Valida vastavalt teenusele. Vaikimisi on valitud "ei".
