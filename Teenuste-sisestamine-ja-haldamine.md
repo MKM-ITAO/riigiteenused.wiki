@@ -67,7 +67,7 @@ Näitajad, mille kohta statistikat sisestada:
 - Meede, millega teenus on seotud - Rahandusministeeriumi strateegilise planeerimise mõistes 3. planeerimistasand. Meede on alavaldkonnast lähtuv planeerimistasand, mis on üldjuhul valitsemisalapõhine ja ühe alaeesmärgi saavutamisele suunatud omavahel seotud tegevuste kogum, millel on mõõdetav eesmärk (viide: https://sites.google.com/site/eelarvejuhend/eelarveklassifikaatori-juhend1/andmeobjekt).
 - Tegevus, millega teenus on seotud -  Rahandusministeeriumi strateegilise planeerimise mõistes 4. planeerimistasand.Tegevus on meetmest lähtuv planeerimistasand ehk meetme elluviimisele suunatud toiming, mille mõõdetav väljund on teenus või kaup. Tegevusel on järgmised omadused: loogiline seos teiste tegevuste või projektiga, sisendite tarbimine, seonduvad kulud, sisendi andmine avaliku teenuse osutamisse. Tegevus on valitsemisala põhine(viide: https://sites.google.com/site/eelarvejuhend/eelarveklassifikaatori-juhend1/andmeobjekt)
 + __Teenuse seisund__ – kohustuslik väli. Kokku on kolm erinevat seisundit
-   -  Loomisel - teenus on loomisel (pole veel täielikult valmis), kuid teenuse kirjeldus on avalik kasutajatele. 
+   -  Loomisel - teenus on loomisel (teenus ise pole veel täielikult valmis), kuid teenuse kirjeldus on avalik kasutajatele. 
    -  Aktiivne - teenus on valmis ja kasutajale avalik. 
    -  Arhiveeritud - teenus ei ole enam kasutusel ning selle kirjeldust kasutajale ei avalikustata. 
           
