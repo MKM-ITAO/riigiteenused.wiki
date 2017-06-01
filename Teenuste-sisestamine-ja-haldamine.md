@@ -23,7 +23,7 @@ Teenuse sisutüübil on palju väljasid. Järgnevalt on välja toodud kõik väl
 - Allasutuse registrikood - väärtus on vaikimisi määratud
 - Osakond / Üksus – teenuse osutaja osakond
 - Lisainfo ja märkused teenuse osutaja kohta  – täiendav info teenuse osutaja kohta
-- __Teenuse pealkiri__ - kohustuslik väli. Maksimum tähemärkide arv on 220 tähemärki. Teenuse nimi kuvatakse kasutajale välja statistika ja otsingu vaadetes. Teenuse nime sõnastamisel panna rõhku kliendivaatele: „mida klient peab/saab teha?“. Vältida ametniku vaadet teenustele: menetlemine, rakendamine, korraldamine, läbivaatamine vms. 
+- __Teenuse pealkiri__ - kohustuslik väli. Maksimum tähemärkide arv on 220 tähemärki. Teenuse nimi kuvatakse kasutajale välja statistika ja otsingu vaadetes.  
 - Sündmus –  elu –või ärisündmus, millega teenus on seotud (nt. lapse sünd, ettevõtte asutamine). Lisada juhul, kui asutus on määratlenud elu- või ärisündmused inimeste elus. 
 - __Teenuse prefix__ - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
 - __Tunnus__  - genereeritakse automaatselt. Vajalik teenuste eristamiseks.
