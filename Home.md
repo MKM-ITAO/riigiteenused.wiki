@@ -17,3 +17,5 @@ Teemad, mille kohta infot leiad:
 - [Juhend teenuste sisestamiseks ja haldamiseks](https://github.com/MKM-ITAO/riigiteenused/wiki/Teenuste-sisestamine-ja-haldamine)
 
 - [Service description form screenshots](https://github.com/MKM-ITAO/riigiteenused/wiki/Service-description-form)
+
+- [Teenuse kirjeldamise vorm](https://github.com/MKM-ITAO/riigiteenused/wiki/Teenuse-kirjeldamise-vorm)
